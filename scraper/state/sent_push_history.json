@@ -3572,5 +3572,12 @@
     "date": "2026-11-28",
     "channel": "https://t.me/ForexBrief",
     "type": "COMMUNITY_TELEGRAM"
+  },
+  "telegram_forexbrief_morning_2026-11-29": {
+    "sent_at": "2026-11-29T04:56:01.853430+00:00",
+    "slot": "morning",
+    "date": "2026-11-29",
+    "channel": "https://t.me/ForexBrief",
+    "type": "COMMUNITY_TELEGRAM"
   }
 }
