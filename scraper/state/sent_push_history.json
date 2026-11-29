@@ -3606,5 +3606,11 @@
     "india_title": "\ud83d\udcb8 Overnight Rollover & Swap Rate Check",
     "global_title": "\ud83d\udcb8 Overnight Swap Rate Verification",
     "type": "WEEKDAY_2HOUR_RETENTION"
+  },
+  "session_sydney_2026-11-30": {
+    "sent_at": "2026-11-29T21:30:33.162496+00:00",
+    "session": "SYDNEY",
+    "date": "2026-11-29",
+    "high_impact_count": 1
   }
 }
