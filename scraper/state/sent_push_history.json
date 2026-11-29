@@ -3579,5 +3579,18 @@
     "date": "2026-11-29",
     "channel": "https://t.me/ForexBrief",
     "type": "COMMUNITY_TELEGRAM"
+  },
+  "retention_special_monthend_flow_2026_11_2026-11-29_19": {
+    "sent_at": "2026-11-29T13:54:50.111101+00:00",
+    "slot": "monthend_flow_2026_11",
+    "date": "2026-11-29",
+    "type": "SPECIAL_MACRO_HOOK"
+  },
+  "telegram_forexbrief_evening_2026-11-29": {
+    "sent_at": "2026-11-29T13:54:50.111101+00:00",
+    "slot": "evening",
+    "date": "2026-11-29",
+    "channel": "https://t.me/ForexBrief",
+    "type": "COMMUNITY_TELEGRAM"
   }
 }
