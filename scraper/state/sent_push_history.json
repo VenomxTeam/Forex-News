@@ -3652,5 +3652,13 @@
     "india_title": "\ud83d\udcf0 European Breaking Headlines",
     "global_title": "\ud83d\udcf0 European Mid-Day Macro Wire",
     "type": "WEEKDAY_2HOUR_RETENTION"
+  },
+  "retention_weekday_slot_04pm_2026-11-30": {
+    "sent_at": "2026-11-30T12:27:19.329103+00:00",
+    "slot": "slot_04pm",
+    "date": "2026-11-30",
+    "india_title": "\ud83d\udcbc Capital Protection Rule: Never Trade Blind",
+    "global_title": "\ud83d\udcbc Capital Preservation Rule: News Discipline",
+    "type": "WEEKDAY_2HOUR_RETENTION"
   }
 }
