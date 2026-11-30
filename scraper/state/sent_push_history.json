@@ -3612,5 +3612,20 @@
     "session": "SYDNEY",
     "date": "2026-11-29",
     "high_impact_count": 1
+  },
+  "30m_cny_ratingdog_manufacturing_pmi_20261130": {
+    "sent_at": "2026-11-30T01:14:05.260169+00:00",
+    "event_id": "cny_ratingdog_manufacturing_pmi_20261130",
+    "currency": "CNY",
+    "title": "RatingDog Manufacturing PMI",
+    "scheduled_time": "2026-11-30T01:45:00Z",
+    "window": "30m",
+    "type": "EVENT_COUNTDOWN"
+  },
+  "daily_morning_red_2026-11-30": {
+    "sent_at": "2026-11-30T01:14:05.260169+00:00",
+    "date": "2026-11-30",
+    "high_impact_count": 1,
+    "type": "DAILY_MORNING_HIGH_IMPACT_DIGEST"
   }
 }
