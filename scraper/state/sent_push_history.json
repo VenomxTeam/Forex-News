@@ -3660,5 +3660,50 @@
     "india_title": "\ud83d\udcbc Capital Protection Rule: Never Trade Blind",
     "global_title": "\ud83d\udcbc Capital Preservation Rule: News Discipline",
     "type": "WEEKDAY_2HOUR_RETENTION"
+  },
+  "15m_jpy_capital_spending_qy_20261130": {
+    "sent_at": "2026-11-30T23:35:37.182821+00:00",
+    "event_id": "jpy_capital_spending_qy_20261130",
+    "currency": "JPY",
+    "title": "Capital Spending q/y",
+    "scheduled_time": "2026-11-30T23:50:00Z",
+    "window": "15m",
+    "type": "EVENT_COUNTDOWN"
+  },
+  "30m_usd_rcmtipp_economic_optimism_20261201": {
+    "sent_at": "2026-11-30T23:35:37.182821+00:00",
+    "event_id": "usd_rcmtipp_economic_optimism_20261201",
+    "currency": "USD",
+    "title": "RCM/TIPP Economic Optimism",
+    "scheduled_time": "2026-12-01T00:00:00Z",
+    "window": "30m",
+    "type": "EVENT_COUNTDOWN"
+  },
+  "30m_usd_omdia_total_vehicle_sales_20261201": {
+    "sent_at": "2026-11-30T23:35:37.182821+00:00",
+    "event_id": "usd_omdia_total_vehicle_sales_20261201",
+    "currency": "USD",
+    "title": "Omdia Total Vehicle Sales",
+    "scheduled_time": "2026-12-01T00:00:00Z",
+    "window": "30m",
+    "type": "EVENT_COUNTDOWN"
+  },
+  "30m_nzd_gdt_price_index_20261201": {
+    "sent_at": "2026-11-30T23:35:37.182821+00:00",
+    "event_id": "nzd_gdt_price_index_20261201",
+    "currency": "NZD",
+    "title": "GDT Price Index",
+    "scheduled_time": "2026-12-01T00:00:00Z",
+    "window": "30m",
+    "type": "EVENT_COUNTDOWN"
+  },
+  "wrap_jpy_unemployment_rate_20261130": {
+    "sent_at": "2026-11-30T23:35:37.182821+00:00",
+    "event_id": "jpy_unemployment_rate_20261130",
+    "currency": "JPY",
+    "title": "Unemployment Rate",
+    "actual": "2.4%",
+    "scheduled_time": "2026-11-30T23:30:00Z",
+    "type": "POST_NEWS_WRAP"
   }
 }
