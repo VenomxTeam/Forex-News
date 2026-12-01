@@ -3719,5 +3719,26 @@
     "india_title": "\u26a1 Institutional Pre-Market Focus",
     "global_title": "\u26a1 Pre-Europe Order Flow Alert",
     "type": "WEEKDAY_2HOUR_RETENTION"
+  },
+  "session_ny_2026-12-01": {
+    "sent_at": "2026-12-01T13:38:36.863736+00:00",
+    "session": "NEW_YORK",
+    "date": "2026-12-01",
+    "high_impact_count": 3
+  },
+  "retention_weekday_slot_06pm_2026-12-01": {
+    "sent_at": "2026-12-01T13:38:36.863736+00:00",
+    "slot": "slot_06pm",
+    "date": "2026-12-01",
+    "india_title": "\ud83c\udf10 Currency Heatmap: US Session Shift",
+    "global_title": "\ud83c\udf10 Currency Heatmap: New York Session Shift",
+    "type": "WEEKDAY_2HOUR_RETENTION"
+  },
+  "telegram_forexbrief_evening_2026-12-01": {
+    "sent_at": "2026-12-01T13:38:36.863736+00:00",
+    "slot": "evening",
+    "date": "2026-12-01",
+    "channel": "https://t.me/ForexBrief",
+    "type": "COMMUNITY_TELEGRAM"
   }
 }
