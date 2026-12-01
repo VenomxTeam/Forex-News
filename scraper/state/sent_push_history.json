@@ -3705,5 +3705,19 @@
     "actual": "2.4%",
     "scheduled_time": "2026-11-30T23:30:00Z",
     "type": "POST_NEWS_WRAP"
+  },
+  "daily_morning_red_2026-12-01": {
+    "sent_at": "2026-12-01T02:52:46.929084+00:00",
+    "date": "2026-12-01",
+    "high_impact_count": 2,
+    "type": "DAILY_MORNING_HIGH_IMPACT_DIGEST"
+  },
+  "retention_weekday_slot_08am_2026-12-01": {
+    "sent_at": "2026-12-01T02:52:46.929084+00:00",
+    "slot": "slot_08am",
+    "date": "2026-12-01",
+    "india_title": "\u26a1 Institutional Pre-Market Focus",
+    "global_title": "\u26a1 Pre-Europe Order Flow Alert",
+    "type": "WEEKDAY_2HOUR_RETENTION"
   }
 }
