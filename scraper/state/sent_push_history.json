@@ -3740,5 +3740,13 @@
     "date": "2026-12-01",
     "channel": "https://t.me/ForexBrief",
     "type": "COMMUNITY_TELEGRAM"
+  },
+  "retention_weekday_slot_04pm_2026-12-02": {
+    "sent_at": "2026-12-02T12:13:12.550190+00:00",
+    "slot": "slot_04pm",
+    "date": "2026-12-02",
+    "india_title": "\ud83e\uddee Risk Management Check: 1-Tap Lot Calculator",
+    "global_title": "\ud83e\uddee Position Size Check: 1-Tap Lot Calculator",
+    "type": "WEEKDAY_2HOUR_RETENTION"
   }
 }
