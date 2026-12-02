@@ -3748,5 +3748,13 @@
     "india_title": "\ud83e\uddee Risk Management Check: 1-Tap Lot Calculator",
     "global_title": "\ud83e\uddee Position Size Check: 1-Tap Lot Calculator",
     "type": "WEEKDAY_2HOUR_RETENTION"
+  },
+  "retention_weekday_slot_08pm_2026-12-02": {
+    "sent_at": "2026-12-02T15:58:30.886566+00:00",
+    "slot": "slot_08pm",
+    "date": "2026-12-02",
+    "india_title": "\ud83c\udf10 London & New York Overlap Session Active",
+    "global_title": "\ud83c\udf10 London & New York Overlap Session Active",
+    "type": "WEEKDAY_2HOUR_RETENTION"
   }
 }
