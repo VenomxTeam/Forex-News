@@ -3756,5 +3756,47 @@
     "india_title": "\ud83c\udf10 London & New York Overlap Session Active",
     "global_title": "\ud83c\udf10 London & New York Overlap Session Active",
     "type": "WEEKDAY_2HOUR_RETENTION"
+  },
+  "15m_usd_natural_gas_storage_20261203": {
+    "sent_at": "2026-12-03T15:13:04.005110+00:00",
+    "event_id": "usd_natural_gas_storage_20261203",
+    "currency": "USD",
+    "title": "Natural Gas Storage",
+    "scheduled_time": "2026-12-03T15:30:00Z",
+    "window": "15m",
+    "type": "EVENT_COUNTDOWN"
+  },
+  "wrap_usd_ism_services_pmi_20261203": {
+    "sent_at": "2026-12-03T15:13:04.005110+00:00",
+    "event_id": "usd_ism_services_pmi_20261203",
+    "currency": "USD",
+    "title": "ISM Services PMI",
+    "actual": "55.8",
+    "scheduled_time": "2026-12-03T15:00:00Z",
+    "type": "POST_NEWS_WRAP"
+  },
+  "wrap_usd_factory_orders_mm_20261203": {
+    "sent_at": "2026-12-03T15:13:04.005110+00:00",
+    "event_id": "usd_factory_orders_mm_20261203",
+    "currency": "USD",
+    "title": "Factory Orders m/m",
+    "actual": "",
+    "scheduled_time": "2026-12-03T15:00:00Z",
+    "type": "POST_NEWS_WRAP"
+  },
+  "retention_weekday_slot_08pm_2026-12-03": {
+    "sent_at": "2026-12-03T15:13:04.005110+00:00",
+    "slot": "slot_08pm",
+    "date": "2026-12-03",
+    "india_title": "\ud83c\udfc6 Gold (XAU/USD) & Major Pairs Update",
+    "global_title": "\ud83c\udfc6 Gold (XAU/USD) & Major Pairs Update",
+    "type": "WEEKDAY_2HOUR_RETENTION"
+  },
+  "telegram_forexbrief_evening_2026-12-03": {
+    "sent_at": "2026-12-03T15:13:04.005110+00:00",
+    "slot": "evening",
+    "date": "2026-12-03",
+    "channel": "https://t.me/ForexBrief",
+    "type": "COMMUNITY_TELEGRAM"
   }
 }
