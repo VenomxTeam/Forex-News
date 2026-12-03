@@ -3798,5 +3798,13 @@
     "date": "2026-12-03",
     "channel": "https://t.me/ForexBrief",
     "type": "COMMUNITY_TELEGRAM"
+  },
+  "retention_weekday_slot_10pm_2026-12-03": {
+    "sent_at": "2026-12-03T17:53:45.149738+00:00",
+    "slot": "slot_10pm",
+    "date": "2026-12-03",
+    "india_title": "\ud83d\udd2e Tomorrow's Macro Minefield Preview",
+    "global_title": "\ud83d\udd2e Tomorrow's Economic Minefield Preview",
+    "type": "WEEKDAY_2HOUR_RETENTION"
   }
 }
