@@ -3820,5 +3820,14 @@
     "india_title": "\ud83d\udcf0 European Breaking Headlines",
     "global_title": "\ud83d\udcf0 European Mid-Day Macro Wire",
     "type": "WEEKDAY_2HOUR_RETENTION"
+  },
+  "15m_gbp_construction_pmi_20261204": {
+    "sent_at": "2026-12-04T09:20:55.512100+00:00",
+    "event_id": "gbp_construction_pmi_20261204",
+    "currency": "GBP",
+    "title": "Construction PMI",
+    "scheduled_time": "2026-12-04T09:30:00Z",
+    "window": "15m",
+    "type": "EVENT_COUNTDOWN"
   }
 }
