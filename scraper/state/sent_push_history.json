@@ -3829,5 +3829,13 @@
     "scheduled_time": "2026-12-04T09:30:00Z",
     "window": "15m",
     "type": "EVENT_COUNTDOWN"
+  },
+  "retention_weekday_slot_10pm_2026-12-04": {
+    "sent_at": "2026-12-04T17:39:13.059199+00:00",
+    "slot": "slot_10pm",
+    "date": "2026-12-04",
+    "india_title": "\ud83d\udca1 Trader Mindset: Continuous Improvement",
+    "global_title": "\ud83d\udca1 Trader Growth: Consistency Over Speed",
+    "type": "WEEKDAY_2HOUR_RETENTION"
   }
 }
