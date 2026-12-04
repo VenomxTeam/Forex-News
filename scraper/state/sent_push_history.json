@@ -3806,5 +3806,19 @@
     "india_title": "\ud83d\udd2e Tomorrow's Macro Minefield Preview",
     "global_title": "\ud83d\udd2e Tomorrow's Economic Minefield Preview",
     "type": "WEEKDAY_2HOUR_RETENTION"
+  },
+  "session_london_2026-12-04": {
+    "sent_at": "2026-12-04T08:46:13.435223+00:00",
+    "session": "LONDON",
+    "date": "2026-12-04",
+    "high_impact_count": 5
+  },
+  "retention_weekday_slot_02pm_2026-12-04": {
+    "sent_at": "2026-12-04T08:46:13.435223+00:00",
+    "slot": "slot_02pm",
+    "date": "2026-12-04",
+    "india_title": "\ud83d\udcf0 European Breaking Headlines",
+    "global_title": "\ud83d\udcf0 European Mid-Day Macro Wire",
+    "type": "WEEKDAY_2HOUR_RETENTION"
   }
 }

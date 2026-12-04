@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03T15:12:56Z",
+  "updated_at": "2026-12-04T08:46:05Z",
   "events": [
     {
       "id": "nzd_bank_holiday_20240101",
@@ -195955,7 +195955,7 @@
       "time": "2026-12-04T10:00:00Z",
       "forecast": "0.3%",
       "previous": "-0.7%",
-      "actual": "",
+      "actual": "0.8%",
       "description": "",
       "category": "Economic"
     },
