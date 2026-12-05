@@ -3843,5 +3843,14 @@
     "slot": "sat_1130am",
     "date": "2026-12-05",
     "type": "SATURDAY_RETENTION"
+  },
+  "30m_aud_anz_job_advertisements_mm_20261206_1": {
+    "sent_at": "2026-12-05T23:23:19.635285+00:00",
+    "event_id": "aud_anz_job_advertisements_mm_20261206_1",
+    "currency": "AUD",
+    "title": "ANZ Job Advertisements m/m",
+    "scheduled_time": "2026-12-06T00:00:00Z",
+    "window": "30m",
+    "type": "EVENT_COUNTDOWN"
   }
 }
