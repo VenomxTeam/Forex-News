@@ -3837,5 +3837,11 @@
     "india_title": "\ud83d\udca1 Trader Mindset: Continuous Improvement",
     "global_title": "\ud83d\udca1 Trader Growth: Consistency Over Speed",
     "type": "WEEKDAY_2HOUR_RETENTION"
+  },
+  "retention_sat_sat_1130am_2026-12-05": {
+    "sent_at": "2026-12-05T08:16:26.061262+00:00",
+    "slot": "sat_1130am",
+    "date": "2026-12-05",
+    "type": "SATURDAY_RETENTION"
   }
 }
