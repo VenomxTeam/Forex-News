@@ -3852,5 +3852,11 @@
     "scheduled_time": "2026-12-06T00:00:00Z",
     "window": "30m",
     "type": "EVENT_COUNTDOWN"
+  },
+  "retention_sun_sun_0500pm_2026-12-06": {
+    "sent_at": "2026-12-06T13:18:11.477314+00:00",
+    "slot": "sun_0500pm",
+    "date": "2026-12-06",
+    "type": "SUNDAY_RETENTION"
   }
 }
