@@ -3865,5 +3865,11 @@
     "date": "2026-12-06",
     "channel": "https://t.me/ForexBrief",
     "type": "COMMUNITY_TELEGRAM"
+  },
+  "session_sydney_2026-12-07": {
+    "sent_at": "2026-12-06T21:21:32.561450+00:00",
+    "session": "SYDNEY",
+    "date": "2026-12-06",
+    "high_impact_count": 0
   }
 }
