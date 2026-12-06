@@ -3858,5 +3858,12 @@
     "slot": "sun_0500pm",
     "date": "2026-12-06",
     "type": "SUNDAY_RETENTION"
+  },
+  "telegram_forexbrief_evening_2026-12-06": {
+    "sent_at": "2026-12-06T13:49:27.663529+00:00",
+    "slot": "evening",
+    "date": "2026-12-06",
+    "channel": "https://t.me/ForexBrief",
+    "type": "COMMUNITY_TELEGRAM"
   }
 }
