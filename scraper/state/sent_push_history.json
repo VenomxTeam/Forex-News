@@ -3912,5 +3912,13 @@
     "scheduled_time": "2026-12-07T03:35:00Z",
     "window": "30m",
     "type": "EVENT_COUNTDOWN"
+  },
+  "retention_weekday_slot_04pm_2026-12-07": {
+    "sent_at": "2026-12-07T12:07:27.657278+00:00",
+    "slot": "slot_04pm",
+    "date": "2026-12-07",
+    "india_title": "\ud83d\udea8 High-Impact US News Countdown",
+    "global_title": "\ud83d\udea8 High-Impact US Economic Data Incoming",
+    "type": "WEEKDAY_2HOUR_RETENTION"
   }
 }
