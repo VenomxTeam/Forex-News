@@ -3871,5 +3871,19 @@
     "session": "SYDNEY",
     "date": "2026-12-06",
     "high_impact_count": 0
+  },
+  "daily_morning_red_2026-12-07": {
+    "sent_at": "2026-12-07T02:41:16.584775+00:00",
+    "date": "2026-12-07",
+    "high_impact_count": 2,
+    "type": "DAILY_MORNING_HIGH_IMPACT_DIGEST"
+  },
+  "retention_weekday_slot_08am_2026-12-07": {
+    "sent_at": "2026-12-07T02:41:16.584775+00:00",
+    "slot": "slot_08am",
+    "date": "2026-12-07",
+    "india_title": "\u2615 Good Morning Trader! Aaj Ka Gameplan Ready?",
+    "global_title": "\u2615 Morning Market Prep: Today's High-Impact Releases",
+    "type": "WEEKDAY_2HOUR_RETENTION"
   }
 }
