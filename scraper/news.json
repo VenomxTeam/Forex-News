@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07T02:58:43Z",
+  "updated_at": "2026-12-07T12:47:37Z",
   "events": [
     {
       "id": "nzd_bank_holiday_20240101",
@@ -196277,7 +196277,7 @@
       "time": "2026-12-07T08:00:00Z",
       "forecast": "",
       "previous": "759B",
-      "actual": "",
+      "actual": "765.7B",
       "description": "",
       "category": "Economic"
     },
@@ -196291,7 +196291,7 @@
       "time": "2026-12-07T08:00:00Z",
       "forecast": "",
       "previous": "3.1%",
-      "actual": "",
+      "actual": "3.1%",
       "description": "",
       "category": "Economic"
     },
@@ -196319,7 +196319,7 @@
       "time": "2026-12-07T10:00:00Z",
       "forecast": "",
       "previous": "0.0%",
-      "actual": "",
+      "actual": "0%",
       "description": "",
       "category": "Economic"
     },
@@ -196331,9 +196331,9 @@
       "title": "Revised GDP q/q",
       "impact": "yellow",
       "time": "2026-12-07T10:00:00Z",
-      "forecast": "",
+      "forecast": "0.4%",
       "previous": "0.4%",
-      "actual": "",
+      "actual": "0.4%",
       "description": "",
       "category": "Economic"
     },

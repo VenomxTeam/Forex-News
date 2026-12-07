@@ -3920,5 +3920,13 @@
     "india_title": "\ud83d\udea8 High-Impact US News Countdown",
     "global_title": "\ud83d\udea8 High-Impact US Economic Data Incoming",
     "type": "WEEKDAY_2HOUR_RETENTION"
+  },
+  "retention_weekday_slot_06pm_2026-12-07": {
+    "sent_at": "2026-12-07T12:47:48.012372+00:00",
+    "slot": "slot_06pm",
+    "date": "2026-12-07",
+    "india_title": "\ud83d\udee1\ufe0f Stop Loss Verification Alert",
+    "global_title": "\ud83d\udee1\ufe0f Protect Capital: Verify Your Stop Loss",
+    "type": "WEEKDAY_2HOUR_RETENTION"
   }
 }
