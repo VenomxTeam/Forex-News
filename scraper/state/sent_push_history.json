@@ -3943,5 +3943,13 @@
     "date": "2026-12-08",
     "high_impact_count": 4,
     "type": "DAILY_MORNING_HIGH_IMPACT_DIGEST"
+  },
+  "retention_weekday_slot_08am_2026-12-08": {
+    "sent_at": "2026-12-08T02:45:22.363242+00:00",
+    "slot": "slot_08am",
+    "date": "2026-12-08",
+    "india_title": "\ud83d\udcca Currency Strength Heatmap Update",
+    "global_title": "\ud83d\udcca Live Currency Heatmap: Morning Momentum",
+    "type": "WEEKDAY_2HOUR_RETENTION"
   }
 }
