@@ -3928,5 +3928,20 @@
     "india_title": "\ud83d\udee1\ufe0f Stop Loss Verification Alert",
     "global_title": "\ud83d\udee1\ufe0f Protect Capital: Verify Your Stop Loss",
     "type": "WEEKDAY_2HOUR_RETENTION"
+  },
+  "15m_nzd_rbnz_press_conference_20261208": {
+    "sent_at": "2026-12-08T01:52:22.238114+00:00",
+    "event_id": "nzd_rbnz_press_conference_20261208",
+    "currency": "NZD",
+    "title": "RBNZ Press Conference",
+    "scheduled_time": "2026-12-08T02:00:00Z",
+    "window": "15m",
+    "type": "EVENT_COUNTDOWN"
+  },
+  "daily_morning_red_2026-12-08": {
+    "sent_at": "2026-12-08T01:52:22.238114+00:00",
+    "date": "2026-12-08",
+    "high_impact_count": 4,
+    "type": "DAILY_MORNING_HIGH_IMPACT_DIGEST"
   }
 }
