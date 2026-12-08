@@ -3980,5 +3980,23 @@
     "date": "2026-12-08",
     "channel": "https://t.me/ForexBrief",
     "type": "COMMUNITY_TELEGRAM"
+  },
+  "15m_jpy_m2_money_stock_yy_20261208": {
+    "sent_at": "2026-12-08T23:40:41.085441+00:00",
+    "event_id": "jpy_m2_money_stock_yy_20261208",
+    "currency": "JPY",
+    "title": "M2 Money Stock y/y",
+    "scheduled_time": "2026-12-08T23:50:00Z",
+    "window": "15m",
+    "type": "EVENT_COUNTDOWN"
+  },
+  "30m_gbp_rics_house_price_balance_20261209": {
+    "sent_at": "2026-12-08T23:40:41.085441+00:00",
+    "event_id": "gbp_rics_house_price_balance_20261209",
+    "currency": "GBP",
+    "title": "RICS House Price Balance",
+    "scheduled_time": "2026-12-09T00:01:00Z",
+    "window": "30m",
+    "type": "EVENT_COUNTDOWN"
   }
 }
