@@ -4012,5 +4012,13 @@
     "india_title": "\ud83d\udc8e Unlock PRO Trading Edge: Live Institutional Feed",
     "global_title": "\ud83d\udc8e Unlock Institutional PRO Edge: Ad-Free Real-Time Feed",
     "type": "WEEKDAY_2HOUR_RETENTION"
+  },
+  "retention_weekday_slot_04pm_2026-12-09": {
+    "sent_at": "2026-12-09T11:53:56.255535+00:00",
+    "slot": "slot_04pm",
+    "date": "2026-12-09",
+    "india_title": "\ud83d\udcc8 US Dollar Index (DXY) Testing Key Levels",
+    "global_title": "\ud83d\udcc8 US Dollar Index (DXY) at Key Technical Pivot",
+    "type": "WEEKDAY_2HOUR_RETENTION"
   }
 }
