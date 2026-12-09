@@ -4004,5 +4004,13 @@
     "session": "TOKYO",
     "date": "2026-12-09",
     "high_impact_count": 7
+  },
+  "retention_weekday_slot_12pm_2026-12-09": {
+    "sent_at": "2026-12-09T07:56:34.465405+00:00",
+    "slot": "slot_12pm",
+    "date": "2026-12-09",
+    "india_title": "\ud83d\udc8e Unlock PRO Trading Edge: Live Institutional Feed",
+    "global_title": "\ud83d\udc8e Unlock Institutional PRO Edge: Ad-Free Real-Time Feed",
+    "type": "WEEKDAY_2HOUR_RETENTION"
   }
 }
