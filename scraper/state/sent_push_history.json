@@ -3998,5 +3998,11 @@
     "scheduled_time": "2026-12-09T00:01:00Z",
     "window": "30m",
     "type": "EVENT_COUNTDOWN"
+  },
+  "session_tokyo_2026-12-09": {
+    "sent_at": "2026-12-09T00:29:56.661949+00:00",
+    "session": "TOKYO",
+    "date": "2026-12-09",
+    "high_impact_count": 7
   }
 }
