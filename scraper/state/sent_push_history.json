@@ -4034,5 +4034,13 @@
     "india_title": "\ud83e\uddee Risk Management Check: 1-Tap Lot Calculator",
     "global_title": "\ud83e\uddee Position Size Check: 1-Tap Lot Calculator",
     "type": "WEEKDAY_2HOUR_RETENTION"
+  },
+  "retention_weekday_slot_10pm_2026-12-10": {
+    "sent_at": "2026-12-10T17:05:25.430336+00:00",
+    "slot": "slot_10pm",
+    "date": "2026-12-10",
+    "india_title": "\ud83d\udcd3 Daily Trade Audit: Sone Se Pehle Log Karo",
+    "global_title": "\ud83d\udcd3 Daily Trade Audit: Review Today's Execution",
+    "type": "WEEKDAY_2HOUR_RETENTION"
   }
 }
