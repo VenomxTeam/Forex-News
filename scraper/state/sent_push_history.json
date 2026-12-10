@@ -4026,5 +4026,13 @@
     "date": "2026-12-10",
     "high_impact_count": 7,
     "type": "DAILY_MORNING_HIGH_IMPACT_DIGEST"
+  },
+  "retention_weekday_slot_04pm_2026-12-10": {
+    "sent_at": "2026-12-10T11:11:09.864824+00:00",
+    "slot": "slot_04pm",
+    "date": "2026-12-10",
+    "india_title": "\ud83e\uddee Risk Management Check: 1-Tap Lot Calculator",
+    "global_title": "\ud83e\uddee Position Size Check: 1-Tap Lot Calculator",
+    "type": "WEEKDAY_2HOUR_RETENTION"
   }
 }
