@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09T11:53:46Z",
+  "updated_at": "2026-12-10T02:06:59Z",
   "events": [
     {
       "id": "nzd_bank_holiday_20240101",
@@ -4028,7 +4028,7 @@
       "impact": "red",
       "time": "2024-01-24T14:45:00Z",
       "forecast": "",
-      "previous": "",
+      "previous": "2.8%",
       "actual": "",
       "description": "",
       "category": "Economic"
@@ -11994,7 +11994,7 @@
       "impact": "red",
       "time": "2024-03-06T14:45:00Z",
       "forecast": "",
-      "previous": "",
+      "previous": "2.8%",
       "actual": "",
       "description": "",
       "category": "Economic"
@@ -18588,7 +18588,7 @@
       "impact": "red",
       "time": "2024-04-10T13:45:00Z",
       "forecast": "",
-      "previous": "",
+      "previous": "2.8%",
       "actual": "",
       "description": "",
       "category": "Economic"
@@ -29410,7 +29410,7 @@
       "impact": "red",
       "time": "2024-06-05T13:45:00Z",
       "forecast": "",
-      "previous": "",
+      "previous": "2.8%",
       "actual": "",
       "description": "",
       "category": "Economic"
@@ -38258,7 +38258,7 @@
       "impact": "red",
       "time": "2024-07-24T13:45:00Z",
       "forecast": "",
-      "previous": "",
+      "previous": "2.8%",
       "actual": "",
       "description": "",
       "category": "Economic"
@@ -45594,7 +45594,7 @@
       "impact": "red",
       "time": "2024-09-04T13:45:00Z",
       "forecast": "",
-      "previous": "",
+      "previous": "2.8%",
       "actual": "",
       "description": "",
       "category": "Economic"
@@ -54932,7 +54932,7 @@
       "impact": "red",
       "time": "2024-10-23T13:45:00Z",
       "forecast": "",
-      "previous": "",
+      "previous": "2.8%",
       "actual": "",
       "description": "",
       "category": "Economic"
@@ -64732,7 +64732,7 @@
       "impact": "red",
       "time": "2024-12-11T14:45:00Z",
       "forecast": "",
-      "previous": "",
+      "previous": "2.8%",
       "actual": "",
       "description": "",
       "category": "Economic"
@@ -72866,7 +72866,7 @@
       "impact": "red",
       "time": "2025-01-29T14:45:00Z",
       "forecast": "",
-      "previous": "",
+      "previous": "2.8%",
       "actual": "",
       "description": "",
       "category": "Economic"
@@ -81728,7 +81728,7 @@
       "impact": "red",
       "time": "2025-03-12T13:45:00Z",
       "forecast": "",
-      "previous": "",
+      "previous": "2.8%",
       "actual": "",
       "description": "",
       "category": "Economic"
@@ -88462,7 +88462,7 @@
       "impact": "red",
       "time": "2025-04-16T13:45:00Z",
       "forecast": "",
-      "previous": "",
+      "previous": "2.8%",
       "actual": "",
       "description": "",
       "category": "Economic"
@@ -98332,7 +98332,7 @@
       "impact": "red",
       "time": "2025-06-04T13:45:00Z",
       "forecast": "",
-      "previous": "",
+      "previous": "2.8%",
       "actual": "",
       "description": "",
       "category": "Economic"
@@ -108160,7 +108160,7 @@
       "impact": "red",
       "time": "2025-07-30T13:45:00Z",
       "forecast": "",
-      "previous": "",
+      "previous": "2.8%",
       "actual": "",
       "description": "",
       "category": "Economic"
@@ -117330,7 +117330,7 @@
       "impact": "red",
       "time": "2025-09-17T13:45:00Z",
       "forecast": "",
-      "previous": "",
+      "previous": "2.8%",
       "actual": "",
       "description": "",
       "category": "Economic"
@@ -125548,7 +125548,7 @@
       "impact": "red",
       "time": "2025-10-29T13:45:00Z",
       "forecast": "",
-      "previous": "",
+      "previous": "2.8%",
       "actual": "",
       "description": "",
       "category": "Economic"
@@ -134354,7 +134354,7 @@
       "impact": "red",
       "time": "2025-12-10T14:45:00Z",
       "forecast": "",
-      "previous": "",
+      "previous": "2.8%",
       "actual": "",
       "description": "",
       "category": "Economic"
@@ -143104,7 +143104,7 @@
       "impact": "red",
       "time": "2026-01-28T14:45:00Z",
       "forecast": "",
-      "previous": "",
+      "previous": "2.8%",
       "actual": "",
       "description": "",
       "category": "Economic"
@@ -153338,7 +153338,7 @@
       "impact": "red",
       "time": "2026-03-18T13:45:00Z",
       "forecast": "",
-      "previous": "",
+      "previous": "2.8%",
       "actual": "",
       "description": "",
       "category": "Economic"
@@ -161360,7 +161360,7 @@
       "impact": "red",
       "time": "2026-04-29T13:45:00Z",
       "forecast": "",
-      "previous": "",
+      "previous": "2.8%",
       "actual": "",
       "description": "",
       "category": "Economic"
@@ -170586,7 +170586,7 @@
       "impact": "red",
       "time": "2026-06-10T13:45:00Z",
       "forecast": "",
-      "previous": "",
+      "previous": "2.8%",
       "actual": "",
       "description": "",
       "category": "Economic"
@@ -177110,7 +177110,7 @@
       "impact": "red",
       "time": "2026-07-15T13:45:00Z",
       "forecast": "",
-      "previous": "",
+      "previous": "2.8%",
       "actual": "",
       "description": "",
       "category": "Economic"
@@ -185594,7 +185594,7 @@
       "impact": "red",
       "time": "2026-09-02T13:45:00Z",
       "forecast": "",
-      "previous": "",
+      "previous": "2.8%",
       "actual": "",
       "description": "",
       "category": "Economic"
@@ -194358,7 +194358,7 @@
       "impact": "red",
       "time": "2026-10-28T13:45:00Z",
       "forecast": "",
-      "previous": "",
+      "previous": "2.8%",
       "actual": "",
       "description": "",
       "category": "Economic"
@@ -196807,9 +196807,9 @@
       "title": "BOC Rate Statement",
       "impact": "red",
       "time": "2026-12-09T14:45:00Z",
-      "forecast": "",
-      "previous": "",
-      "actual": "",
+      "forecast": "2.8%",
+      "previous": "2.5%",
+      "actual": "2.8%",
       "description": "",
       "category": "Economic"
     },
@@ -196893,7 +196893,7 @@
       "time": "2026-12-09T19:00:00Z",
       "forecast": "4.25%",
       "previous": "4.00%",
-      "actual": "",
+      "actual": "3.6%",
       "description": "",
       "category": "Economic"
     },
@@ -196975,9 +196975,9 @@
       "title": "PPI y/y",
       "impact": "yellow",
       "time": "2026-12-09T23:50:00Z",
-      "forecast": "",
+      "forecast": "7.2%",
       "previous": "7.1%",
-      "actual": "",
+      "actual": "7.7%",
       "description": "",
       "category": "Economic"
     },
@@ -203696,7 +203696,7 @@
       "impact": "red",
       "time": "2027-01-27T14:45:00Z",
       "forecast": "",
-      "previous": "",
+      "previous": "2.8%",
       "actual": "",
       "description": "",
       "category": "Economic"
@@ -213734,7 +213734,7 @@
       "impact": "red",
       "time": "2027-03-17T13:45:00Z",
       "forecast": "",
-      "previous": "",
+      "previous": "2.8%",
       "actual": "",
       "description": "",
       "category": "Economic"
@@ -221672,7 +221672,7 @@
       "impact": "red",
       "time": "2027-04-28T13:45:00Z",
       "forecast": "",
-      "previous": "",
+      "previous": "2.8%",
       "actual": "",
       "description": "",
       "category": "Economic"
@@ -230870,7 +230870,7 @@
       "impact": "red",
       "time": "2027-06-09T13:45:00Z",
       "forecast": "",
-      "previous": "",
+      "previous": "2.8%",
       "actual": "",
       "description": "",
       "category": "Economic"
@@ -238332,7 +238332,7 @@
       "impact": "red",
       "time": "2027-07-21T13:45:00Z",
       "forecast": "",
-      "previous": "",
+      "previous": "2.8%",
       "actual": "",
       "description": "",
       "category": "Economic"
@@ -245514,7 +245514,7 @@
       "impact": "red",
       "time": "2027-09-01T13:45:00Z",
       "forecast": "",
-      "previous": "",
+      "previous": "2.8%",
       "actual": "",
       "description": "",
       "category": "Economic"
@@ -254656,7 +254656,7 @@
       "impact": "red",
       "time": "2027-10-27T13:45:00Z",
       "forecast": "",
-      "previous": "",
+      "previous": "2.8%",
       "actual": "",
       "description": "",
       "category": "Economic"
@@ -261782,7 +261782,7 @@
       "impact": "red",
       "time": "2027-12-08T14:45:00Z",
       "forecast": "",
-      "previous": "",
+      "previous": "2.8%",
       "actual": "",
       "description": "",
       "category": "Economic"

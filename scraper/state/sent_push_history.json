@@ -4020,5 +4020,11 @@
     "india_title": "\ud83d\udcc8 US Dollar Index (DXY) Testing Key Levels",
     "global_title": "\ud83d\udcc8 US Dollar Index (DXY) at Key Technical Pivot",
     "type": "WEEKDAY_2HOUR_RETENTION"
+  },
+  "daily_morning_red_2026-12-10": {
+    "sent_at": "2026-12-10T02:07:09.136029+00:00",
+    "date": "2026-12-10",
+    "high_impact_count": 7,
+    "type": "DAILY_MORNING_HIGH_IMPACT_DIGEST"
   }
 }
