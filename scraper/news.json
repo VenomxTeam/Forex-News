@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10T17:05:17Z",
+  "updated_at": "2026-12-11T08:37:59Z",
   "events": [
     {
       "id": "nzd_bank_holiday_20240101",
@@ -197255,9 +197255,9 @@
       "title": "GDP m/m",
       "impact": "red",
       "time": "2026-12-11T07:00:00Z",
-      "forecast": "",
+      "forecast": "0.1%",
       "previous": "0.2%",
-      "actual": "",
+      "actual": "0%",
       "description": "",
       "category": "Economic"
     },
@@ -197283,9 +197283,9 @@
       "title": "Goods Trade Balance",
       "impact": "yellow",
       "time": "2026-12-11T07:00:00Z",
-      "forecast": "",
+      "forecast": "-20.9B",
       "previous": "-22.3B",
-      "actual": "",
+      "actual": "-22.4B",
       "description": "",
       "category": "Economic"
     },

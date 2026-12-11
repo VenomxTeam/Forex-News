@@ -4050,5 +4050,28 @@
     "india_title": "\u2615 Good Morning Trader! Aaj Ka Gameplan Ready?",
     "global_title": "\u2615 Morning Market Prep: Today's High-Impact Releases",
     "type": "WEEKDAY_2HOUR_RETENTION"
+  },
+  "30m_eur_italian_industrial_production_mm_20261211": {
+    "sent_at": "2026-12-11T08:38:09.355666+00:00",
+    "event_id": "eur_italian_industrial_production_mm_20261211",
+    "currency": "EUR",
+    "title": "Italian Industrial Production m/m",
+    "scheduled_time": "2026-12-11T09:00:00Z",
+    "window": "30m",
+    "type": "EVENT_COUNTDOWN"
+  },
+  "session_london_2026-12-11": {
+    "sent_at": "2026-12-11T08:38:09.355666+00:00",
+    "session": "LONDON",
+    "date": "2026-12-11",
+    "high_impact_count": 1
+  },
+  "retention_weekday_slot_02pm_2026-12-11": {
+    "sent_at": "2026-12-11T08:38:09.355666+00:00",
+    "slot": "slot_02pm",
+    "date": "2026-12-11",
+    "india_title": "\ud83c\udf10 Currency Flow Alert: Strongest vs Weakest",
+    "global_title": "\ud83c\udf10 Currency Strength Divergence Detected",
+    "type": "WEEKDAY_2HOUR_RETENTION"
   }
 }
