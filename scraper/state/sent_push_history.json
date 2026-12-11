@@ -4042,5 +4042,13 @@
     "india_title": "\ud83d\udcd3 Daily Trade Audit: Sone Se Pehle Log Karo",
     "global_title": "\ud83d\udcd3 Daily Trade Audit: Review Today's Execution",
     "type": "WEEKDAY_2HOUR_RETENTION"
+  },
+  "retention_weekday_slot_08am_2026-12-11": {
+    "sent_at": "2026-12-11T04:22:35.520043+00:00",
+    "slot": "slot_08am",
+    "date": "2026-12-11",
+    "india_title": "\u2615 Good Morning Trader! Aaj Ka Gameplan Ready?",
+    "global_title": "\u2615 Morning Market Prep: Today's High-Impact Releases",
+    "type": "WEEKDAY_2HOUR_RETENTION"
   }
 }
