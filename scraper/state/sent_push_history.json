@@ -4073,5 +4073,11 @@
     "india_title": "\ud83c\udf10 Currency Flow Alert: Strongest vs Weakest",
     "global_title": "\ud83c\udf10 Currency Strength Divergence Detected",
     "type": "WEEKDAY_2HOUR_RETENTION"
+  },
+  "retention_sat_sat_0330pm_2026-12-12": {
+    "sent_at": "2026-12-12T10:59:38.349527+00:00",
+    "slot": "sat_0330pm",
+    "date": "2026-12-12",
+    "type": "SATURDAY_RETENTION"
   }
 }
