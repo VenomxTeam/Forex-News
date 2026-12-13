@@ -4085,5 +4085,17 @@
     "slot": "sun_1200pm",
     "date": "2026-12-13",
     "type": "SUNDAY_RETENTION"
+  },
+  "sunday_digest_2026_w50": {
+    "sent_at": "2026-12-13T16:37:51.418519+00:00",
+    "year": 2026,
+    "week_num": 50,
+    "upcoming_count": 21
+  },
+  "retention_sun_sun_0930pm_2026-12-13": {
+    "sent_at": "2026-12-13T16:37:51.418519+00:00",
+    "slot": "sun_0930pm",
+    "date": "2026-12-13",
+    "type": "SUNDAY_RETENTION"
   }
 }
