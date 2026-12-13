@@ -4079,5 +4079,11 @@
     "slot": "sat_0330pm",
     "date": "2026-12-12",
     "type": "SATURDAY_RETENTION"
+  },
+  "retention_sun_sun_1200pm_2026-12-13": {
+    "sent_at": "2026-12-13T06:59:42.863638+00:00",
+    "slot": "sun_1200pm",
+    "date": "2026-12-13",
+    "type": "SUNDAY_RETENTION"
   }
 }
