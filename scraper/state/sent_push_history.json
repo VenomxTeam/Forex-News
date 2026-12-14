@@ -4097,5 +4097,13 @@
     "slot": "sun_0930pm",
     "date": "2026-12-13",
     "type": "SUNDAY_RETENTION"
+  },
+  "retention_weekday_slot_12pm_2026-12-14": {
+    "sent_at": "2026-12-14T06:44:28.311466+00:00",
+    "slot": "slot_12pm",
+    "date": "2026-12-14",
+    "india_title": "\ud83d\udcca Mid-Day Market Check: European Outlook",
+    "global_title": "\ud83d\udcca Mid-Day Market Check: European Outlook",
+    "type": "WEEKDAY_2HOUR_RETENTION"
   }
 }
