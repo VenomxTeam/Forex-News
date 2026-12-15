@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14T10:24:24Z",
+  "updated_at": "2026-12-15T07:51:59Z",
   "events": [
     {
       "id": "nzd_bank_holiday_20240101",
@@ -197663,7 +197663,7 @@
       "time": "2026-12-14T13:30:00Z",
       "forecast": "",
       "previous": "2.0%",
-      "actual": "",
+      "actual": "2%",
       "description": "",
       "category": "Economic"
     },
@@ -197675,9 +197675,9 @@
       "title": "Trimmed CPI y/y",
       "impact": "red",
       "time": "2026-12-14T13:30:00Z",
-      "forecast": "",
+      "forecast": "1.9%",
       "previous": "1.8%",
-      "actual": "",
+      "actual": "1.7%",
       "description": "",
       "category": "Economic"
     },
@@ -197815,9 +197815,9 @@
       "title": "Unemployment Rate",
       "impact": "red",
       "time": "2026-12-15T07:00:00Z",
-      "forecast": "",
+      "forecast": "4.6%",
       "previous": "4.9%",
-      "actual": "",
+      "actual": "4.7%",
       "description": "",
       "category": "Economic"
     },
@@ -197873,7 +197873,7 @@
       "time": "2026-12-15T07:30:00Z",
       "forecast": "",
       "previous": "-0.1%",
-      "actual": "",
+      "actual": "0.4%",
       "description": "",
       "category": "Economic"
     },
