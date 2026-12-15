@@ -4113,5 +4113,19 @@
     "india_title": "\ud83d\udcca Mid-Day Market Pulse: Gold & Major Crosses",
     "global_title": "\ud83d\udcca Mid-Day Market Pulse: Gold & Major Crosses",
     "type": "WEEKDAY_2HOUR_RETENTION"
+  },
+  "daily_morning_red_2026-12-15": {
+    "sent_at": "2026-12-15T02:48:15.221822+00:00",
+    "date": "2026-12-15",
+    "high_impact_count": 3,
+    "type": "DAILY_MORNING_HIGH_IMPACT_DIGEST"
+  },
+  "retention_weekday_slot_08am_2026-12-15": {
+    "sent_at": "2026-12-15T02:48:15.221822+00:00",
+    "slot": "slot_08am",
+    "date": "2026-12-15",
+    "india_title": "\u2615 Good Morning Trader! Aaj Ka Gameplan Ready?",
+    "global_title": "\u2615 Morning Market Prep: Today's High-Impact Releases",
+    "type": "WEEKDAY_2HOUR_RETENTION"
   }
 }
