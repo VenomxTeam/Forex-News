@@ -4135,5 +4135,23 @@
     "india_title": "\u26a1 European Crosses & Gold Radar",
     "global_title": "\u26a1 European Crosses & Gold Radar",
     "type": "WEEKDAY_2HOUR_RETENTION"
+  },
+  "wrap_aud_flash_manufacturing_pmi_20261215": {
+    "sent_at": "2026-12-15T22:14:10.277392+00:00",
+    "event_id": "aud_flash_manufacturing_pmi_20261215",
+    "currency": "AUD",
+    "title": "Flash Manufacturing PMI",
+    "actual": "",
+    "scheduled_time": "2026-12-15T22:00:00Z",
+    "type": "POST_NEWS_WRAP"
+  },
+  "wrap_aud_flash_services_pmi_20261215": {
+    "sent_at": "2026-12-15T22:14:10.277392+00:00",
+    "event_id": "aud_flash_services_pmi_20261215",
+    "currency": "AUD",
+    "title": "Flash Services PMI",
+    "actual": "",
+    "scheduled_time": "2026-12-15T22:00:00Z",
+    "type": "POST_NEWS_WRAP"
   }
 }
