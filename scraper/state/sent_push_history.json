@@ -4193,5 +4193,56 @@
     "india_title": "\ud83d\udcf0 European Breaking Headlines",
     "global_title": "\ud83d\udcf0 European Mid-Day Macro Wire",
     "type": "WEEKDAY_2HOUR_RETENTION"
+  },
+  "0m_usd_flash_manufacturing_pmi_20261216": {
+    "sent_at": "2026-12-16T14:42:45.996579+00:00",
+    "event_id": "usd_flash_manufacturing_pmi_20261216",
+    "currency": "USD",
+    "title": "Flash Manufacturing PMI",
+    "scheduled_time": "2026-12-16T14:45:00Z",
+    "window": "0m",
+    "type": "EVENT_COUNTDOWN"
+  },
+  "0m_usd_flash_services_pmi_20261216": {
+    "sent_at": "2026-12-16T14:42:45.996579+00:00",
+    "event_id": "usd_flash_services_pmi_20261216",
+    "currency": "USD",
+    "title": "Flash Services PMI",
+    "scheduled_time": "2026-12-16T14:45:00Z",
+    "window": "0m",
+    "type": "EVENT_COUNTDOWN"
+  },
+  "15m_usd_business_inventories_mm_20261216": {
+    "sent_at": "2026-12-16T14:42:45.996579+00:00",
+    "event_id": "usd_business_inventories_mm_20261216",
+    "currency": "USD",
+    "title": "Business Inventories m/m",
+    "scheduled_time": "2026-12-16T15:00:00Z",
+    "window": "15m",
+    "type": "EVENT_COUNTDOWN"
+  },
+  "15m_usd_nahb_housing_market_index_20261216": {
+    "sent_at": "2026-12-16T14:42:45.996579+00:00",
+    "event_id": "usd_nahb_housing_market_index_20261216",
+    "currency": "USD",
+    "title": "NAHB Housing Market Index",
+    "scheduled_time": "2026-12-16T15:00:00Z",
+    "window": "15m",
+    "type": "EVENT_COUNTDOWN"
+  },
+  "retention_weekday_slot_08pm_2026-12-16": {
+    "sent_at": "2026-12-16T14:42:45.996579+00:00",
+    "slot": "slot_08pm",
+    "date": "2026-12-16",
+    "india_title": "\ud83c\udfaf Overlap Trading Rule: Lock In Profits",
+    "global_title": "\ud83c\udfaf Overlap Strategy: Secure Your Profits",
+    "type": "WEEKDAY_2HOUR_RETENTION"
+  },
+  "telegram_forexbrief_evening_2026-12-16": {
+    "sent_at": "2026-12-16T14:42:45.996579+00:00",
+    "slot": "evening",
+    "date": "2026-12-16",
+    "channel": "https://t.me/ForexBrief",
+    "type": "COMMUNITY_TELEGRAM"
   }
 }
