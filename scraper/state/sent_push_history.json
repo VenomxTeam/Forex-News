@@ -4153,5 +4153,19 @@
     "actual": "",
     "scheduled_time": "2026-12-15T22:00:00Z",
     "type": "POST_NEWS_WRAP"
+  },
+  "daily_morning_red_2026-12-16": {
+    "sent_at": "2026-12-16T03:24:05.740315+00:00",
+    "date": "2026-12-16",
+    "high_impact_count": 6,
+    "type": "DAILY_MORNING_HIGH_IMPACT_DIGEST"
+  },
+  "retention_weekday_slot_08am_2026-12-16": {
+    "sent_at": "2026-12-16T03:24:05.740315+00:00",
+    "slot": "slot_08am",
+    "date": "2026-12-16",
+    "india_title": "\ud83d\udcca Currency Strength Heatmap Update",
+    "global_title": "\ud83d\udcca Live Currency Heatmap: Morning Momentum",
+    "type": "WEEKDAY_2HOUR_RETENTION"
   }
 }

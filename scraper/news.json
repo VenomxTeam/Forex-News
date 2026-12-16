@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15T07:51:59Z",
+  "updated_at": "2026-12-16T03:23:58Z",
   "events": [
     {
       "id": "nzd_bank_holiday_20240101",
@@ -197927,9 +197927,9 @@
       "title": "Housing Starts",
       "impact": "yellow",
       "time": "2026-12-15T13:15:00Z",
-      "forecast": "",
+      "forecast": "247.5K",
       "previous": "245K",
-      "actual": "",
+      "actual": "258.4K",
       "description": "",
       "category": "Economic"
     },
@@ -197943,7 +197943,7 @@
       "time": "2026-12-15T13:15:00Z",
       "forecast": "",
       "previous": "21.0K",
-      "actual": "9000",
+      "actual": "1250",
       "description": "",
       "category": "Economic"
     },
@@ -197969,9 +197969,9 @@
       "title": "Core PPI m/m",
       "impact": "red",
       "time": "2026-12-15T13:30:00Z",
-      "forecast": "",
+      "forecast": "0.2%",
       "previous": "0.3%",
-      "actual": "",
+      "actual": "0.4%",
       "description": "",
       "category": "Economic"
     },
@@ -197983,9 +197983,9 @@
       "title": "PPI m/m",
       "impact": "red",
       "time": "2026-12-15T13:30:00Z",
-      "forecast": "",
+      "forecast": "-0.2%",
       "previous": "0.3%",
-      "actual": "",
+      "actual": "-0.1%",
       "description": "",
       "category": "Economic"
     },
@@ -198095,9 +198095,9 @@
       "title": "Trade Balance",
       "impact": "yellow",
       "time": "2026-12-15T23:50:00Z",
-      "forecast": "",
+      "forecast": "-602.1B",
       "previous": "-0.8T",
-      "actual": "",
+      "actual": "-1217B",
       "description": "",
       "category": "Economic"
     },
