@@ -4167,5 +4167,31 @@
     "india_title": "\ud83d\udcca Currency Strength Heatmap Update",
     "global_title": "\ud83d\udcca Live Currency Heatmap: Morning Momentum",
     "type": "WEEKDAY_2HOUR_RETENTION"
+  },
+  "15m_eur_italian_trade_balance_20261216": {
+    "sent_at": "2026-12-16T09:51:06.564301+00:00",
+    "event_id": "eur_italian_trade_balance_20261216",
+    "currency": "EUR",
+    "title": "Italian Trade Balance",
+    "scheduled_time": "2026-12-16T10:00:00Z",
+    "window": "15m",
+    "type": "EVENT_COUNTDOWN"
+  },
+  "15m_eur_trade_balance_20261216": {
+    "sent_at": "2026-12-16T09:51:06.564301+00:00",
+    "event_id": "eur_trade_balance_20261216",
+    "currency": "EUR",
+    "title": "Trade Balance",
+    "scheduled_time": "2026-12-16T10:00:00Z",
+    "window": "15m",
+    "type": "EVENT_COUNTDOWN"
+  },
+  "retention_weekday_slot_02pm_2026-12-16": {
+    "sent_at": "2026-12-16T09:51:06.564301+00:00",
+    "slot": "slot_02pm",
+    "date": "2026-12-16",
+    "india_title": "\ud83d\udcf0 European Breaking Headlines",
+    "global_title": "\ud83d\udcf0 European Mid-Day Macro Wire",
+    "type": "WEEKDAY_2HOUR_RETENTION"
   }
 }
