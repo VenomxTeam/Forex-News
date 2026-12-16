@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T14:42:36Z",
+  "updated_at": "2026-12-16T22:29:15Z",
   "events": [
     {
       "id": "nzd_bank_holiday_20240101",
@@ -198529,9 +198529,9 @@
       "title": "GDP q/q",
       "impact": "red",
       "time": "2026-12-16T21:45:00Z",
-      "forecast": "",
+      "forecast": "0.5%",
       "previous": "0.8%",
-      "actual": "",
+      "actual": "0.6%",
       "description": "",
       "category": "Economic"
     },
