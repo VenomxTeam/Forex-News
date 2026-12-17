@@ -4258,5 +4258,13 @@
     "india_title": "\u26a1 Institutional Pre-Market Focus",
     "global_title": "\u26a1 Pre-Europe Order Flow Alert",
     "type": "WEEKDAY_2HOUR_RETENTION"
+  },
+  "retention_weekday_slot_12pm_2026-12-17": {
+    "sent_at": "2026-12-17T07:06:47.287683+00:00",
+    "slot": "slot_12pm",
+    "date": "2026-12-17",
+    "india_title": "\ud83d\udc8e Unlock PRO Trading Edge: Live Institutional Feed",
+    "global_title": "\ud83d\udc8e Unlock Institutional PRO Edge: Ad-Free Real-Time Feed",
+    "type": "WEEKDAY_2HOUR_RETENTION"
   }
 }
