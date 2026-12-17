@@ -4314,5 +4314,59 @@
     "india_title": "\ud83d\udcb8 Overnight Rollover & Swap Rate Check",
     "global_title": "\ud83d\udcb8 Overnight Swap Rate Verification",
     "type": "WEEKDAY_2HOUR_RETENTION"
+  },
+  "15m_jpy_boj_press_conference_20261218": {
+    "sent_at": "2026-12-17T23:45:48.655762+00:00",
+    "event_id": "jpy_boj_press_conference_20261218",
+    "currency": "JPY",
+    "title": "BOJ Press Conference",
+    "scheduled_time": "2026-12-18T00:00:00Z",
+    "window": "15m",
+    "type": "EVENT_COUNTDOWN"
+  },
+  "15m_gbp_cbi_industrial_order_expectations_20261218": {
+    "sent_at": "2026-12-17T23:45:48.655762+00:00",
+    "event_id": "gbp_cbi_industrial_order_expectations_20261218",
+    "currency": "GBP",
+    "title": "CBI Industrial Order Expectations",
+    "scheduled_time": "2026-12-18T00:00:00Z",
+    "window": "15m",
+    "type": "EVENT_COUNTDOWN"
+  },
+  "15m_eur_eu_economic_summit_20261218": {
+    "sent_at": "2026-12-17T23:45:48.655762+00:00",
+    "event_id": "eur_eu_economic_summit_20261218",
+    "currency": "EUR",
+    "title": "EU Economic Summit",
+    "scheduled_time": "2026-12-18T00:00:00Z",
+    "window": "15m",
+    "type": "EVENT_COUNTDOWN"
+  },
+  "15m_usd_fed_monetary_policy_report_20261218": {
+    "sent_at": "2026-12-17T23:45:48.655762+00:00",
+    "event_id": "usd_fed_monetary_policy_report_20261218",
+    "currency": "USD",
+    "title": "Fed Monetary Policy Report",
+    "scheduled_time": "2026-12-18T00:00:00Z",
+    "window": "15m",
+    "type": "EVENT_COUNTDOWN"
+  },
+  "15m_usd_treasury_currency_report_20261218": {
+    "sent_at": "2026-12-17T23:45:48.655762+00:00",
+    "event_id": "usd_treasury_currency_report_20261218",
+    "currency": "USD",
+    "title": "Treasury Currency Report",
+    "scheduled_time": "2026-12-18T00:00:00Z",
+    "window": "15m",
+    "type": "EVENT_COUNTDOWN"
+  },
+  "wrap_jpy_national_core_cpi_yy_20261217": {
+    "sent_at": "2026-12-17T23:45:48.655762+00:00",
+    "event_id": "jpy_national_core_cpi_yy_20261217",
+    "currency": "JPY",
+    "title": "National Core CPI y/y",
+    "actual": "",
+    "scheduled_time": "2026-12-17T23:30:00Z",
+    "type": "POST_NEWS_WRAP"
   }
 }
