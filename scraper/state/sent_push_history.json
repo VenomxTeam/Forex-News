@@ -4283,5 +4283,20 @@
     "india_title": "\ud83c\udfaf US Session Pre-Market Setup",
     "global_title": "\ud83c\udfaf US Session Pre-Market Watch",
     "type": "WEEKDAY_2HOUR_RETENTION"
+  },
+  "retention_weekday_slot_06pm_2026-12-17": {
+    "sent_at": "2026-12-17T14:14:05.783307+00:00",
+    "slot": "slot_06pm",
+    "date": "2026-12-17",
+    "india_title": "\ud83c\udf10 Currency Heatmap: US Session Shift",
+    "global_title": "\ud83c\udf10 Currency Heatmap: New York Session Shift",
+    "type": "WEEKDAY_2HOUR_RETENTION"
+  },
+  "telegram_forexbrief_evening_2026-12-17": {
+    "sent_at": "2026-12-17T14:14:05.783307+00:00",
+    "slot": "evening",
+    "date": "2026-12-17",
+    "channel": "https://t.me/ForexBrief",
+    "type": "COMMUNITY_TELEGRAM"
   }
 }
