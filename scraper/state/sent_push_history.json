@@ -4250,5 +4250,13 @@
     "date": "2026-12-17",
     "high_impact_count": 8,
     "type": "DAILY_MORNING_HIGH_IMPACT_DIGEST"
+  },
+  "retention_weekday_slot_08am_2026-12-17": {
+    "sent_at": "2026-12-17T02:41:54.438741+00:00",
+    "slot": "slot_08am",
+    "date": "2026-12-17",
+    "india_title": "\u26a1 Institutional Pre-Market Focus",
+    "global_title": "\u26a1 Pre-Europe Order Flow Alert",
+    "type": "WEEKDAY_2HOUR_RETENTION"
   }
 }
