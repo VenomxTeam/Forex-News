@@ -4306,5 +4306,13 @@
     "india_title": "\ud83d\udcf0 Breaking News & Fed Commentary",
     "global_title": "\ud83d\udcf0 Breaking Macro Wire & Fed Commentary",
     "type": "WEEKDAY_2HOUR_RETENTION"
+  },
+  "retention_weekday_slot_12am_2026-12-18": {
+    "sent_at": "2026-12-17T19:01:22.840216+00:00",
+    "slot": "slot_12am",
+    "date": "2026-12-18",
+    "india_title": "\ud83d\udcb8 Overnight Rollover & Swap Rate Check",
+    "global_title": "\ud83d\udcb8 Overnight Swap Rate Verification",
+    "type": "WEEKDAY_2HOUR_RETENTION"
   }
 }
