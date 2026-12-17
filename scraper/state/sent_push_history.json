@@ -4244,5 +4244,11 @@
     "date": "2026-12-16",
     "channel": "https://t.me/ForexBrief",
     "type": "COMMUNITY_TELEGRAM"
+  },
+  "daily_morning_red_2026-12-17": {
+    "sent_at": "2026-12-17T01:04:07.418447+00:00",
+    "date": "2026-12-17",
+    "high_impact_count": 8,
+    "type": "DAILY_MORNING_HIGH_IMPACT_DIGEST"
   }
 }
