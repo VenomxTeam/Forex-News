@@ -4266,5 +4266,22 @@
     "india_title": "\ud83d\udc8e Unlock PRO Trading Edge: Live Institutional Feed",
     "global_title": "\ud83d\udc8e Unlock Institutional PRO Edge: Ad-Free Real-Time Feed",
     "type": "WEEKDAY_2HOUR_RETENTION"
+  },
+  "wrap_eur_german_ifo_business_climate_20261217": {
+    "sent_at": "2026-12-17T09:09:05.729127+00:00",
+    "event_id": "eur_german_ifo_business_climate_20261217",
+    "currency": "EUR",
+    "title": "German ifo Business Climate",
+    "actual": "",
+    "scheduled_time": "2026-12-17T09:00:00Z",
+    "type": "POST_NEWS_WRAP"
+  },
+  "retention_weekday_slot_02pm_2026-12-17": {
+    "sent_at": "2026-12-17T09:09:05.729127+00:00",
+    "slot": "slot_02pm",
+    "date": "2026-12-17",
+    "india_title": "\ud83c\udfaf US Session Pre-Market Setup",
+    "global_title": "\ud83c\udfaf US Session Pre-Market Watch",
+    "type": "WEEKDAY_2HOUR_RETENTION"
   }
 }
