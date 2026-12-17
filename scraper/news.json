@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T09:08:57Z",
+  "updated_at": "2026-12-17T15:57:37Z",
   "events": [
     {
       "id": "nzd_bank_holiday_20240101",
@@ -198755,7 +198755,7 @@
       "time": "2026-12-17T13:30:00Z",
       "forecast": "",
       "previous": "0.3%",
-      "actual": "",
+      "actual": "-2.9%",
       "description": "",
       "category": "Economic"
     },
@@ -198809,9 +198809,9 @@
       "title": "Unemployment Claims",
       "impact": "orange",
       "time": "2026-12-17T13:30:00Z",
-      "forecast": "",
+      "forecast": "195K",
       "previous": "203K",
-      "actual": "",
+      "actual": "181K",
       "description": "",
       "category": "Economic"
     },
@@ -198823,9 +198823,9 @@
       "title": "Building Permits",
       "impact": "yellow",
       "time": "2026-12-17T13:30:00Z",
-      "forecast": "",
+      "forecast": "1.3M",
       "previous": "1.3M",
-      "actual": "",
+      "actual": "1.2M",
       "description": "",
       "category": "Economic"
     },
@@ -198837,9 +198837,9 @@
       "title": "Housing Starts",
       "impact": "yellow",
       "time": "2026-12-17T13:30:00Z",
-      "forecast": "",
+      "forecast": "1.3M",
       "previous": "1.3M",
-      "actual": "",
+      "actual": "1.2M",
       "description": "",
       "category": "Economic"
     },
