@@ -4417,5 +4417,13 @@
     "india_title": "\ud83d\udcca Mid-Day Market Check: European Outlook",
     "global_title": "\ud83d\udcca Mid-Day Market Check: European Outlook",
     "type": "WEEKDAY_2HOUR_RETENTION"
+  },
+  "retention_weekday_slot_02pm_2026-12-18": {
+    "sent_at": "2026-12-18T10:15:13.994269+00:00",
+    "slot": "slot_02pm",
+    "date": "2026-12-18",
+    "india_title": "\ud83d\udcca Mid-Day Market Pulse: Gold & Major Crosses",
+    "global_title": "\ud83d\udcca Mid-Day Market Pulse: Gold & Major Crosses",
+    "type": "WEEKDAY_2HOUR_RETENTION"
   }
 }
