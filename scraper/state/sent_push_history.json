@@ -4374,5 +4374,13 @@
     "date": "2026-12-18",
     "high_impact_count": 1,
     "type": "DAILY_MORNING_HIGH_IMPACT_DIGEST"
+  },
+  "retention_weekday_slot_08am_2026-12-18": {
+    "sent_at": "2026-12-18T03:34:41.663514+00:00",
+    "slot": "slot_08am",
+    "date": "2026-12-18",
+    "india_title": "\ud83c\udf05 Asian Session Wrap: Key Levels Active",
+    "global_title": "\ud83c\udf05 Asian Session Wrap: Key Levels In Play",
+    "type": "WEEKDAY_2HOUR_RETENTION"
   }
 }
