@@ -4368,5 +4368,11 @@
     "actual": "",
     "scheduled_time": "2026-12-17T23:30:00Z",
     "type": "POST_NEWS_WRAP"
+  },
+  "daily_morning_red_2026-12-18": {
+    "sent_at": "2026-12-18T01:47:40.597652+00:00",
+    "date": "2026-12-18",
+    "high_impact_count": 1,
+    "type": "DAILY_MORNING_HIGH_IMPACT_DIGEST"
   }
 }
