@@ -4382,5 +4382,40 @@
     "india_title": "\ud83c\udf05 Asian Session Wrap: Key Levels Active",
     "global_title": "\ud83c\udf05 Asian Session Wrap: Key Levels In Play",
     "type": "WEEKDAY_2HOUR_RETENTION"
+  },
+  "wrap_eur_german_gfk_consumer_climate_20261218": {
+    "sent_at": "2026-12-18T07:18:21.125830+00:00",
+    "event_id": "eur_german_gfk_consumer_climate_20261218",
+    "currency": "EUR",
+    "title": "German GfK Consumer Climate",
+    "actual": "",
+    "scheduled_time": "2026-12-18T07:00:00Z",
+    "type": "POST_NEWS_WRAP"
+  },
+  "wrap_eur_german_ppi_mm_20261218": {
+    "sent_at": "2026-12-18T07:18:21.125830+00:00",
+    "event_id": "eur_german_ppi_mm_20261218",
+    "currency": "EUR",
+    "title": "German PPI m/m",
+    "actual": "",
+    "scheduled_time": "2026-12-18T07:00:00Z",
+    "type": "POST_NEWS_WRAP"
+  },
+  "wrap_gbp_retail_sales_mm_20261218": {
+    "sent_at": "2026-12-18T07:18:21.125830+00:00",
+    "event_id": "gbp_retail_sales_mm_20261218",
+    "currency": "GBP",
+    "title": "Retail Sales m/m",
+    "actual": "",
+    "scheduled_time": "2026-12-18T07:00:00Z",
+    "type": "POST_NEWS_WRAP"
+  },
+  "retention_weekday_slot_12pm_2026-12-18": {
+    "sent_at": "2026-12-18T07:18:21.125830+00:00",
+    "slot": "slot_12pm",
+    "date": "2026-12-18",
+    "india_title": "\ud83d\udcca Mid-Day Market Check: European Outlook",
+    "global_title": "\ud83d\udcca Mid-Day Market Check: European Outlook",
+    "type": "WEEKDAY_2HOUR_RETENTION"
   }
 }
