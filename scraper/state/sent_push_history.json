@@ -4425,5 +4425,35 @@
     "india_title": "\ud83d\udcca Mid-Day Market Pulse: Gold & Major Crosses",
     "global_title": "\ud83d\udcca Mid-Day Market Pulse: Gold & Major Crosses",
     "type": "WEEKDAY_2HOUR_RETENTION"
+  },
+  "0m_eur_belgian_nbb_business_climate_20261218": {
+    "sent_at": "2026-12-18T13:59:49.665558+00:00",
+    "event_id": "eur_belgian_nbb_business_climate_20261218",
+    "currency": "EUR",
+    "title": "Belgian NBB Business Climate",
+    "scheduled_time": "2026-12-18T14:00:00Z",
+    "window": "0m",
+    "type": "EVENT_COUNTDOWN"
+  },
+  "session_ny_2026-12-18": {
+    "sent_at": "2026-12-18T13:59:49.665558+00:00",
+    "session": "NEW_YORK",
+    "date": "2026-12-18",
+    "high_impact_count": 1
+  },
+  "retention_weekday_slot_06pm_2026-12-18": {
+    "sent_at": "2026-12-18T13:59:49.665558+00:00",
+    "slot": "slot_06pm",
+    "date": "2026-12-18",
+    "india_title": "\ud83c\uddfa\ud83c\uddf8 US Market Hours: Evening Trading Active \ud83d\udd14",
+    "global_title": "\ud83c\uddfa\ud83c\uddf8 US Market Hours: Trading Active \ud83d\udd14",
+    "type": "WEEKDAY_2HOUR_RETENTION"
+  },
+  "telegram_forexbrief_evening_2026-12-18": {
+    "sent_at": "2026-12-18T13:59:49.665558+00:00",
+    "slot": "evening",
+    "date": "2026-12-18",
+    "channel": "https://t.me/ForexBrief",
+    "type": "COMMUNITY_TELEGRAM"
   }
 }
