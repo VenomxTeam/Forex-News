@@ -4455,5 +4455,13 @@
     "date": "2026-12-18",
     "channel": "https://t.me/ForexBrief",
     "type": "COMMUNITY_TELEGRAM"
+  },
+  "retention_weekday_slot_08pm_2026-12-18": {
+    "sent_at": "2026-12-18T16:25:59.971623+00:00",
+    "slot": "slot_08pm",
+    "date": "2026-12-18",
+    "india_title": "\ud83c\udf10 London & New York Overlap Session Active",
+    "global_title": "\ud83c\udf10 London & New York Overlap Session Active",
+    "type": "WEEKDAY_2HOUR_RETENTION"
   }
 }
