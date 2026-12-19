@@ -4476,5 +4476,11 @@
     "date": "2026-12-19",
     "channel": "https://t.me/ForexBrief",
     "type": "COMMUNITY_TELEGRAM"
+  },
+  "retention_sat_sat_0330pm_2026-12-19": {
+    "sent_at": "2026-12-19T11:21:30.882405+00:00",
+    "slot": "sat_0330pm",
+    "date": "2026-12-19",
+    "type": "SATURDAY_RETENTION"
   }
 }
