@@ -4525,5 +4525,17 @@
     "date": "2026-12-20",
     "channel": "https://t.me/ForexBrief",
     "type": "COMMUNITY_TELEGRAM"
+  },
+  "sunday_digest_2026_w51": {
+    "sent_at": "2026-12-20T17:55:08.390701+00:00",
+    "year": 2026,
+    "week_num": 51,
+    "upcoming_count": 3
+  },
+  "retention_sun_sun_0930pm_2026-12-20": {
+    "sent_at": "2026-12-20T17:55:08.390701+00:00",
+    "slot": "sun_0930pm",
+    "date": "2026-12-20",
+    "type": "SUNDAY_RETENTION"
   }
 }
