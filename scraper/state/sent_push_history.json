@@ -4512,5 +4512,18 @@
     "slot": "sun_1200pm",
     "date": "2026-12-20",
     "type": "SUNDAY_RETENTION"
+  },
+  "retention_sun_sun_0500pm_2026-12-20": {
+    "sent_at": "2026-12-20T13:36:17.017779+00:00",
+    "slot": "sun_0500pm",
+    "date": "2026-12-20",
+    "type": "SUNDAY_RETENTION"
+  },
+  "telegram_forexbrief_evening_2026-12-20": {
+    "sent_at": "2026-12-20T13:36:17.017779+00:00",
+    "slot": "evening",
+    "date": "2026-12-20",
+    "channel": "https://t.me/ForexBrief",
+    "type": "COMMUNITY_TELEGRAM"
   }
 }
