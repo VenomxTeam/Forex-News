@@ -4488,5 +4488,14 @@
     "slot": "sat_0730pm",
     "date": "2026-12-19",
     "type": "SATURDAY_RETENTION"
+  },
+  "30m_nzd_credit_card_spending_yy_20261220": {
+    "sent_at": "2026-12-20T01:38:23.434733+00:00",
+    "event_id": "nzd_credit_card_spending_yy_20261220",
+    "currency": "NZD",
+    "title": "Credit Card Spending y/y",
+    "scheduled_time": "2026-12-20T02:00:00Z",
+    "window": "30m",
+    "type": "EVENT_COUNTDOWN"
   }
 }
