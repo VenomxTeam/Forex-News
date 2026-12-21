@@ -4543,5 +4543,20 @@
     "session": "SYDNEY",
     "date": "2026-12-20",
     "high_impact_count": 0
+  },
+  "30m_aud_monetary_policy_meeting_minutes_20261221": {
+    "sent_at": "2026-12-21T00:04:52.624771+00:00",
+    "event_id": "aud_monetary_policy_meeting_minutes_20261221",
+    "currency": "AUD",
+    "title": "Monetary Policy Meeting Minutes",
+    "scheduled_time": "2026-12-21T00:30:00Z",
+    "window": "30m",
+    "type": "EVENT_COUNTDOWN"
+  },
+  "session_tokyo_2026-12-21": {
+    "sent_at": "2026-12-21T00:04:52.624771+00:00",
+    "session": "TOKYO",
+    "date": "2026-12-21",
+    "high_impact_count": 0
   }
 }
