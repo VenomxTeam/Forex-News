@@ -4558,5 +4558,20 @@
     "session": "TOKYO",
     "date": "2026-12-21",
     "high_impact_count": 0
+  },
+  "retention_weekday_slot_10am_2026-12-21": {
+    "sent_at": "2026-12-21T05:19:35.769071+00:00",
+    "slot": "slot_10am",
+    "date": "2026-12-21",
+    "india_title": "\ud83d\udee1\ufe0f Risk Rule: Plan Your Trades, Trade Your Plan",
+    "global_title": "\ud83d\udee1\ufe0f Discipline Check: Wait For Confirmed Setups",
+    "type": "WEEKDAY_2HOUR_RETENTION"
+  },
+  "telegram_forexbrief_morning_2026-12-21": {
+    "sent_at": "2026-12-21T05:19:35.769071+00:00",
+    "slot": "morning",
+    "date": "2026-12-21",
+    "channel": "https://t.me/ForexBrief",
+    "type": "COMMUNITY_TELEGRAM"
   }
 }
