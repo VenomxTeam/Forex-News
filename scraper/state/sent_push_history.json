@@ -4573,5 +4573,13 @@
     "date": "2026-12-21",
     "channel": "https://t.me/ForexBrief",
     "type": "COMMUNITY_TELEGRAM"
+  },
+  "retention_weekday_slot_12pm_2026-12-21": {
+    "sent_at": "2026-12-21T06:44:45.718078+00:00",
+    "slot": "slot_12pm",
+    "date": "2026-12-21",
+    "india_title": "\ud83d\udc8e Unlock PRO Trading Edge: Live Institutional Feed",
+    "global_title": "\ud83d\udc8e Unlock Institutional PRO Edge: Ad-Free Real-Time Feed",
+    "type": "WEEKDAY_2HOUR_RETENTION"
   }
 }
