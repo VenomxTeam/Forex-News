@@ -4595,5 +4595,13 @@
     "india_title": "\ud83c\udf10 Currency Heatmap: US Session Shift",
     "global_title": "\ud83c\udf10 Currency Heatmap: New York Session Shift",
     "type": "WEEKDAY_2HOUR_RETENTION"
+  },
+  "retention_weekday_slot_10pm_2026-12-21": {
+    "sent_at": "2026-12-21T16:30:56.425432+00:00",
+    "slot": "slot_10pm",
+    "date": "2026-12-21",
+    "india_title": "\ud83d\ude80 Level Up to PRO: Advanced AI Market Analysis",
+    "global_title": "\ud83d\ude80 Trade with Institutional PRO Edge",
+    "type": "WEEKDAY_2HOUR_RETENTION"
   }
 }
