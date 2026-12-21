@@ -4603,5 +4603,20 @@
     "india_title": "\ud83d\ude80 Level Up to PRO: Advanced AI Market Analysis",
     "global_title": "\ud83d\ude80 Trade with Institutional PRO Edge",
     "type": "WEEKDAY_2HOUR_RETENTION"
+  },
+  "wrap_usd_api_weekly_statistical_bulletin_20261221": {
+    "sent_at": "2026-12-21T21:40:20.240408+00:00",
+    "event_id": "usd_api_weekly_statistical_bulletin_20261221",
+    "currency": "USD",
+    "title": "API Weekly Statistical Bulletin",
+    "actual": "",
+    "scheduled_time": "2026-12-21T21:30:00Z",
+    "type": "POST_NEWS_WRAP"
+  },
+  "session_sydney_2026-12-22": {
+    "sent_at": "2026-12-21T21:40:20.240408+00:00",
+    "session": "SYDNEY",
+    "date": "2026-12-21",
+    "high_impact_count": 0
   }
 }
