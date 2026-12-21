@@ -4581,5 +4581,19 @@
     "india_title": "\ud83d\udc8e Unlock PRO Trading Edge: Live Institutional Feed",
     "global_title": "\ud83d\udc8e Unlock Institutional PRO Edge: Ad-Free Real-Time Feed",
     "type": "WEEKDAY_2HOUR_RETENTION"
+  },
+  "session_ny_2026-12-21": {
+    "sent_at": "2026-12-21T13:13:30.745719+00:00",
+    "session": "NEW_YORK",
+    "date": "2026-12-21",
+    "high_impact_count": 0
+  },
+  "retention_weekday_slot_06pm_2026-12-21": {
+    "sent_at": "2026-12-21T13:13:30.745719+00:00",
+    "slot": "slot_06pm",
+    "date": "2026-12-21",
+    "india_title": "\ud83c\udf10 Currency Heatmap: US Session Shift",
+    "global_title": "\ud83c\udf10 Currency Heatmap: New York Session Shift",
+    "type": "WEEKDAY_2HOUR_RETENTION"
   }
 }
