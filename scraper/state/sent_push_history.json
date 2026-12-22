@@ -4664,5 +4664,14 @@
     "session": "SYDNEY",
     "date": "2026-12-22",
     "high_impact_count": 0
+  },
+  "15m_jpy_monetary_policy_meeting_minutes_20261222": {
+    "sent_at": "2026-12-22T23:39:24.036227+00:00",
+    "event_id": "jpy_monetary_policy_meeting_minutes_20261222",
+    "currency": "JPY",
+    "title": "Monetary Policy Meeting Minutes",
+    "scheduled_time": "2026-12-22T23:50:00Z",
+    "window": "15m",
+    "type": "EVENT_COUNTDOWN"
   }
 }
