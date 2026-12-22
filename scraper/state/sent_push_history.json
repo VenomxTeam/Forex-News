@@ -4626,5 +4626,13 @@
     "india_title": "\ud83c\udf05 Asian Session Wrap: Key Levels Active",
     "global_title": "\ud83c\udf05 Asian Session Wrap: Key Levels In Play",
     "type": "WEEKDAY_2HOUR_RETENTION"
+  },
+  "retention_weekday_slot_02pm_2026-12-22": {
+    "sent_at": "2026-12-22T09:37:27.271546+00:00",
+    "slot": "slot_02pm",
+    "date": "2026-12-22",
+    "india_title": "\ud83d\udcca Mid-Day Market Pulse: Gold & Major Crosses",
+    "global_title": "\ud83d\udcca Mid-Day Market Pulse: Gold & Major Crosses",
+    "type": "WEEKDAY_2HOUR_RETENTION"
   }
 }
