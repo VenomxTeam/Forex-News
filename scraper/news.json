@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T11:55:36Z",
+  "updated_at": "2026-12-22T18:37:57Z",
   "events": [
     {
       "id": "nzd_bank_holiday_20240101",
@@ -199329,7 +199329,7 @@
       "time": "2026-12-22T13:15:00Z",
       "forecast": "",
       "previous": "21.0K",
-      "actual": "",
+      "actual": "4750",
       "description": "",
       "category": "Economic"
     },
@@ -199355,9 +199355,9 @@
       "title": "CB Consumer Confidence",
       "impact": "orange",
       "time": "2026-12-22T15:00:00Z",
-      "forecast": "",
+      "forecast": "102",
       "previous": "103.3",
-      "actual": "",
+      "actual": "92.2",
       "description": "",
       "category": "Economic"
     },

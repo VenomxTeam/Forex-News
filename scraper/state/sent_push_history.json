@@ -4650,5 +4650,13 @@
     "india_title": "\ud83d\udcd3 Daily Trade Audit: Sone Se Pehle Log Karo",
     "global_title": "\ud83d\udcd3 Daily Trade Audit: Review Today's Execution",
     "type": "WEEKDAY_2HOUR_RETENTION"
+  },
+  "retention_weekday_slot_12am_2026-12-23": {
+    "sent_at": "2026-12-22T18:38:05.490147+00:00",
+    "slot": "slot_12am",
+    "date": "2026-12-23",
+    "india_title": "\ud83c\udf19 Daily Candle Close: Overnight Risk Management",
+    "global_title": "\ud83c\udf19 Daily Candle Close: Manage Overnight Exposure",
+    "type": "WEEKDAY_2HOUR_RETENTION"
   }
 }
