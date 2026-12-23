@@ -4743,5 +4743,41 @@
     "india_title": "\ud83d\udcb8 Overnight Rollover & Swap Rate Check",
     "global_title": "\ud83d\udcb8 Overnight Swap Rate Verification",
     "type": "WEEKDAY_2HOUR_RETENTION"
+  },
+  "15m_jpy_sppi_yy_20261223": {
+    "sent_at": "2026-12-23T23:38:21.649610+00:00",
+    "event_id": "jpy_sppi_yy_20261223",
+    "currency": "JPY",
+    "title": "SPPI y/y",
+    "scheduled_time": "2026-12-23T23:50:00Z",
+    "window": "15m",
+    "type": "EVENT_COUNTDOWN"
+  },
+  "30m_eur_german_bank_holiday_20261224": {
+    "sent_at": "2026-12-23T23:38:21.649610+00:00",
+    "event_id": "eur_german_bank_holiday_20261224",
+    "currency": "EUR",
+    "title": "German Bank Holiday",
+    "scheduled_time": "2026-12-24T00:00:00Z",
+    "window": "30m",
+    "type": "EVENT_COUNTDOWN"
+  },
+  "30m_nzd_bank_holiday_20261224": {
+    "sent_at": "2026-12-23T23:38:21.649610+00:00",
+    "event_id": "nzd_bank_holiday_20261224",
+    "currency": "NZD",
+    "title": "Bank Holiday",
+    "scheduled_time": "2026-12-24T00:00:00Z",
+    "window": "30m",
+    "type": "EVENT_COUNTDOWN"
+  },
+  "30m_aud_bank_holiday_20261224": {
+    "sent_at": "2026-12-23T23:38:21.649610+00:00",
+    "event_id": "aud_bank_holiday_20261224",
+    "currency": "AUD",
+    "title": "Bank Holiday",
+    "scheduled_time": "2026-12-24T00:00:00Z",
+    "window": "30m",
+    "type": "EVENT_COUNTDOWN"
   }
 }
