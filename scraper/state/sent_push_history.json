@@ -4673,5 +4673,11 @@
     "scheduled_time": "2026-12-22T23:50:00Z",
     "window": "15m",
     "type": "EVENT_COUNTDOWN"
+  },
+  "daily_morning_red_2026-12-23": {
+    "sent_at": "2026-12-23T01:56:08.892510+00:00",
+    "date": "2026-12-23",
+    "high_impact_count": 3,
+    "type": "DAILY_MORNING_HIGH_IMPACT_DIGEST"
   }
 }
