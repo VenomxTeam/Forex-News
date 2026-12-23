@@ -4701,5 +4701,13 @@
     "india_title": "\u26a1 European Crosses & Gold Radar",
     "global_title": "\u26a1 European Crosses & Gold Radar",
     "type": "WEEKDAY_2HOUR_RETENTION"
+  },
+  "retention_weekday_slot_04pm_2026-12-23": {
+    "sent_at": "2026-12-23T11:44:12.846608+00:00",
+    "slot": "slot_04pm",
+    "date": "2026-12-23",
+    "india_title": "\ud83d\udea8 High-Impact US News Countdown",
+    "global_title": "\ud83d\udea8 High-Impact US Economic Data Incoming",
+    "type": "WEEKDAY_2HOUR_RETENTION"
   }
 }
