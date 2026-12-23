@@ -4709,5 +4709,22 @@
     "india_title": "\ud83d\udea8 High-Impact US News Countdown",
     "global_title": "\ud83d\udea8 High-Impact US Economic Data Incoming",
     "type": "WEEKDAY_2HOUR_RETENTION"
+  },
+  "wrap_usd_crude_oil_inventories_20261223": {
+    "sent_at": "2026-12-23T15:45:59.604172+00:00",
+    "event_id": "usd_crude_oil_inventories_20261223",
+    "currency": "USD",
+    "title": "Crude Oil Inventories",
+    "actual": "",
+    "scheduled_time": "2026-12-23T15:30:00Z",
+    "type": "POST_NEWS_WRAP"
+  },
+  "retention_weekday_slot_08pm_2026-12-23": {
+    "sent_at": "2026-12-23T15:45:59.604172+00:00",
+    "slot": "slot_08pm",
+    "date": "2026-12-23",
+    "india_title": "\ud83c\udfc6 Gold (XAU/USD) & Major Pairs Update",
+    "global_title": "\ud83c\udfc6 Gold (XAU/USD) & Major Pairs Update",
+    "type": "WEEKDAY_2HOUR_RETENTION"
   }
 }
