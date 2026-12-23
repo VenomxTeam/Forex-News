@@ -4726,5 +4726,22 @@
     "india_title": "\ud83c\udfc6 Gold (XAU/USD) & Major Pairs Update",
     "global_title": "\ud83c\udfc6 Gold (XAU/USD) & Major Pairs Update",
     "type": "WEEKDAY_2HOUR_RETENTION"
+  },
+  "wrap_cad_boc_summary_of_deliberations_20261223": {
+    "sent_at": "2026-12-23T18:33:02.348088+00:00",
+    "event_id": "cad_boc_summary_of_deliberations_20261223",
+    "currency": "CAD",
+    "title": "BOC Summary of Deliberations",
+    "actual": "",
+    "scheduled_time": "2026-12-23T18:30:00Z",
+    "type": "POST_NEWS_WRAP"
+  },
+  "retention_weekday_slot_12am_2026-12-24": {
+    "sent_at": "2026-12-23T18:33:02.348088+00:00",
+    "slot": "slot_12am",
+    "date": "2026-12-24",
+    "india_title": "\ud83d\udcb8 Overnight Rollover & Swap Rate Check",
+    "global_title": "\ud83d\udcb8 Overnight Swap Rate Verification",
+    "type": "WEEKDAY_2HOUR_RETENTION"
   }
 }
