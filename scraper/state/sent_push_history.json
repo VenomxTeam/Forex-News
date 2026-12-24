@@ -4794,5 +4794,13 @@
     "date": "2026-12-24",
     "channel": "https://t.me/ForexBrief",
     "type": "COMMUNITY_TELEGRAM"
+  },
+  "retention_weekday_slot_12pm_2026-12-24": {
+    "sent_at": "2026-12-24T07:16:55.393283+00:00",
+    "slot": "slot_12pm",
+    "date": "2026-12-24",
+    "india_title": "\ud83d\udcc8 Mid-Day Technical Radar",
+    "global_title": "\ud83d\udcc8 Mid-Day Technical Radar",
+    "type": "WEEKDAY_2HOUR_RETENTION"
   }
 }
