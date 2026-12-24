@@ -4842,5 +4842,23 @@
     "india_title": "\ud83d\udca1 Trader Mindset: Continuous Improvement",
     "global_title": "\ud83d\udca1 Trader Growth: Consistency Over Speed",
     "type": "WEEKDAY_2HOUR_RETENTION"
+  },
+  "15m_jpy_tokyo_core_cpi_yy_20261224": {
+    "sent_at": "2026-12-24T23:10:22.984024+00:00",
+    "event_id": "jpy_tokyo_core_cpi_yy_20261224",
+    "currency": "JPY",
+    "title": "Tokyo Core CPI y/y",
+    "scheduled_time": "2026-12-24T23:30:00Z",
+    "window": "15m",
+    "type": "EVENT_COUNTDOWN"
+  },
+  "15m_jpy_unemployment_rate_20261224": {
+    "sent_at": "2026-12-24T23:10:22.984024+00:00",
+    "event_id": "jpy_unemployment_rate_20261224",
+    "currency": "JPY",
+    "title": "Unemployment Rate",
+    "scheduled_time": "2026-12-24T23:30:00Z",
+    "window": "15m",
+    "type": "EVENT_COUNTDOWN"
   }
 }
