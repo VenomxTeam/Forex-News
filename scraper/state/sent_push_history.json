@@ -4802,5 +4802,13 @@
     "india_title": "\ud83d\udcc8 Mid-Day Technical Radar",
     "global_title": "\ud83d\udcc8 Mid-Day Technical Radar",
     "type": "WEEKDAY_2HOUR_RETENTION"
+  },
+  "retention_weekday_slot_04pm_2026-12-24": {
+    "sent_at": "2026-12-24T11:52:41.948689+00:00",
+    "slot": "slot_04pm",
+    "date": "2026-12-24",
+    "india_title": "\ud83d\udcbc Capital Protection Rule: Never Trade Blind",
+    "global_title": "\ud83d\udcbc Capital Preservation Rule: News Discipline",
+    "type": "WEEKDAY_2HOUR_RETENTION"
   }
 }
