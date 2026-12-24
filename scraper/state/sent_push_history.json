@@ -4779,5 +4779,20 @@
     "scheduled_time": "2026-12-24T00:00:00Z",
     "window": "30m",
     "type": "EVENT_COUNTDOWN"
+  },
+  "retention_weekday_slot_10am_2026-12-24": {
+    "sent_at": "2026-12-24T04:30:38.918804+00:00",
+    "slot": "slot_10am",
+    "date": "2026-12-24",
+    "india_title": "\ud83d\udcf0 Breaking Market News & Catalyst Radar",
+    "global_title": "\ud83d\udcf0 Real-Time Macro News & Breaking Catalysts",
+    "type": "WEEKDAY_2HOUR_RETENTION"
+  },
+  "telegram_forexbrief_morning_2026-12-24": {
+    "sent_at": "2026-12-24T04:30:38.918804+00:00",
+    "slot": "morning",
+    "date": "2026-12-24",
+    "channel": "https://t.me/ForexBrief",
+    "type": "COMMUNITY_TELEGRAM"
   }
 }
