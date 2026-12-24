@@ -4810,5 +4810,29 @@
     "india_title": "\ud83d\udcbc Capital Protection Rule: Never Trade Blind",
     "global_title": "\ud83d\udcbc Capital Preservation Rule: News Discipline",
     "type": "WEEKDAY_2HOUR_RETENTION"
+  },
+  "30m_usd_natural_gas_storage_20261224": {
+    "sent_at": "2026-12-24T14:53:52.524268+00:00",
+    "event_id": "usd_natural_gas_storage_20261224",
+    "currency": "USD",
+    "title": "Natural Gas Storage",
+    "scheduled_time": "2026-12-24T15:30:00Z",
+    "window": "30m",
+    "type": "EVENT_COUNTDOWN"
+  },
+  "retention_weekday_slot_08pm_2026-12-24": {
+    "sent_at": "2026-12-24T14:53:52.524268+00:00",
+    "slot": "slot_08pm",
+    "date": "2026-12-24",
+    "india_title": "\ud83c\udfaf Overlap Trading Rule: Lock In Profits",
+    "global_title": "\ud83c\udfaf Overlap Strategy: Secure Your Profits",
+    "type": "WEEKDAY_2HOUR_RETENTION"
+  },
+  "telegram_forexbrief_evening_2026-12-24": {
+    "sent_at": "2026-12-24T14:53:52.524268+00:00",
+    "slot": "evening",
+    "date": "2026-12-24",
+    "channel": "https://t.me/ForexBrief",
+    "type": "COMMUNITY_TELEGRAM"
   }
 }
