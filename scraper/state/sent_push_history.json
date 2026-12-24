@@ -4834,5 +4834,13 @@
     "date": "2026-12-24",
     "channel": "https://t.me/ForexBrief",
     "type": "COMMUNITY_TELEGRAM"
+  },
+  "retention_weekday_slot_10pm_2026-12-24": {
+    "sent_at": "2026-12-24T18:11:24.260850+00:00",
+    "slot": "slot_10pm",
+    "date": "2026-12-24",
+    "india_title": "\ud83d\udca1 Trader Mindset: Continuous Improvement",
+    "global_title": "\ud83d\udca1 Trader Growth: Consistency Over Speed",
+    "type": "WEEKDAY_2HOUR_RETENTION"
   }
 }
