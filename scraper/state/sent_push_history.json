@@ -4882,5 +4882,11 @@
     "india_title": "\ud83d\udc8e Unlock PRO Trading Edge: Live Institutional Feed",
     "global_title": "\ud83d\udc8e Unlock Institutional PRO Edge: Ad-Free Real-Time Feed",
     "type": "WEEKDAY_2HOUR_RETENTION"
+  },
+  "retention_special_yearend_holiday_2026_2026-12-25_16": {
+    "sent_at": "2026-12-25T10:56:20.095430+00:00",
+    "slot": "yearend_holiday_2026",
+    "date": "2026-12-25",
+    "type": "SPECIAL_MACRO_HOOK"
   }
 }
