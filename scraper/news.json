@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T23:10:15Z",
+  "updated_at": "2026-12-25T03:17:16Z",
   "events": [
     {
       "id": "nzd_bank_holiday_20240101",
@@ -199649,9 +199649,9 @@
       "title": "Tokyo Core CPI y/y",
       "impact": "orange",
       "time": "2026-12-24T23:30:00Z",
-      "forecast": "",
+      "forecast": "3.2%",
       "previous": "2.6%",
-      "actual": "",
+      "actual": "2.6%",
       "description": "",
       "category": "Economic"
     },
@@ -199663,9 +199663,9 @@
       "title": "Unemployment Rate",
       "impact": "yellow",
       "time": "2026-12-24T23:30:00Z",
-      "forecast": "",
+      "forecast": "2.4%",
       "previous": "2.4%",
-      "actual": "",
+      "actual": "2.5%",
       "description": "",
       "category": "Economic"
     },

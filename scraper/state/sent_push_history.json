@@ -4866,5 +4866,13 @@
     "session": "TOKYO",
     "date": "2026-12-25",
     "high_impact_count": 0
+  },
+  "retention_weekday_slot_08am_2026-12-25": {
+    "sent_at": "2026-12-25T03:17:23.746428+00:00",
+    "slot": "slot_08am",
+    "date": "2026-12-25",
+    "india_title": "\u26a1 Institutional Pre-Market Focus",
+    "global_title": "\u26a1 Pre-Europe Order Flow Alert",
+    "type": "WEEKDAY_2HOUR_RETENTION"
   }
 }
