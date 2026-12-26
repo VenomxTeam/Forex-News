@@ -4911,5 +4911,11 @@
     "india_title": "\ud83d\ude80 Level Up to PRO: Advanced AI Market Analysis",
     "global_title": "\ud83d\ude80 Trade with Institutional PRO Edge",
     "type": "WEEKDAY_2HOUR_RETENTION"
+  },
+  "retention_sat_sat_0330pm_2026-12-26": {
+    "sent_at": "2026-12-26T10:18:40.417788+00:00",
+    "slot": "sat_0330pm",
+    "date": "2026-12-26",
+    "type": "SATURDAY_RETENTION"
   }
 }
