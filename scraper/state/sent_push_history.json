@@ -4923,5 +4923,23 @@
     "slot": "sat_0730pm",
     "date": "2026-12-26",
     "type": "SATURDAY_RETENTION"
+  },
+  "15m_nzd_bank_holiday_20261227": {
+    "sent_at": "2026-12-26T23:42:43.976407+00:00",
+    "event_id": "nzd_bank_holiday_20261227",
+    "currency": "NZD",
+    "title": "Bank Holiday",
+    "scheduled_time": "2026-12-27T00:00:00Z",
+    "window": "15m",
+    "type": "EVENT_COUNTDOWN"
+  },
+  "15m_aud_bank_holiday_20261227": {
+    "sent_at": "2026-12-26T23:42:43.976407+00:00",
+    "event_id": "aud_bank_holiday_20261227",
+    "currency": "AUD",
+    "title": "Bank Holiday",
+    "scheduled_time": "2026-12-27T00:00:00Z",
+    "window": "15m",
+    "type": "EVENT_COUNTDOWN"
   }
 }
