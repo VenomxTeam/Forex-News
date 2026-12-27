@@ -4941,5 +4941,17 @@
     "scheduled_time": "2026-12-27T00:00:00Z",
     "window": "15m",
     "type": "EVENT_COUNTDOWN"
+  },
+  "sunday_digest_2026_w52": {
+    "sent_at": "2026-12-27T16:30:32.920929+00:00",
+    "year": 2026,
+    "week_num": 52,
+    "upcoming_count": 1
+  },
+  "retention_sun_sun_0930pm_2026-12-27": {
+    "sent_at": "2026-12-27T16:30:32.920929+00:00",
+    "slot": "sun_0930pm",
+    "date": "2026-12-27",
+    "type": "SUNDAY_RETENTION"
   }
 }
