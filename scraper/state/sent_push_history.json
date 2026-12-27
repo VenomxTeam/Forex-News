@@ -4953,5 +4953,11 @@
     "slot": "sun_0930pm",
     "date": "2026-12-27",
     "type": "SUNDAY_RETENTION"
+  },
+  "session_sydney_2026-12-28": {
+    "sent_at": "2026-12-27T21:14:43.006381+00:00",
+    "session": "SYDNEY",
+    "date": "2026-12-27",
+    "high_impact_count": 0
   }
 }
