@@ -4994,5 +4994,13 @@
     "slot": "monthend_flow_2026_12",
     "date": "2026-12-28",
     "type": "SPECIAL_MACRO_HOOK"
+  },
+  "retention_weekday_slot_10pm_2026-12-28": {
+    "sent_at": "2026-12-28T17:40:10.360055+00:00",
+    "slot": "slot_10pm",
+    "date": "2026-12-28",
+    "india_title": "\ud83d\udca1 Trader Mindset: Continuous Improvement",
+    "global_title": "\ud83d\udca1 Trader Growth: Consistency Over Speed",
+    "type": "WEEKDAY_2HOUR_RETENTION"
   }
 }
