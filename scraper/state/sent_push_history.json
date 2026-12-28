@@ -4959,5 +4959,11 @@
     "session": "SYDNEY",
     "date": "2026-12-27",
     "high_impact_count": 0
+  },
+  "session_tokyo_2026-12-28": {
+    "sent_at": "2026-12-28T00:24:30.732674+00:00",
+    "session": "TOKYO",
+    "date": "2026-12-28",
+    "high_impact_count": 0
   }
 }
