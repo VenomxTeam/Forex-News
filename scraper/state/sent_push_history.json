@@ -4965,5 +4965,22 @@
     "session": "TOKYO",
     "date": "2026-12-28",
     "high_impact_count": 0
+  },
+  "30m_eur_german_prelim_cpi_mm_20261228": {
+    "sent_at": "2026-12-28T07:05:53.405617+00:00",
+    "event_id": "eur_german_prelim_cpi_mm_20261228",
+    "currency": "EUR",
+    "title": "German Prelim CPI m/m",
+    "scheduled_time": "2026-12-28T07:29:00Z",
+    "window": "30m",
+    "type": "EVENT_COUNTDOWN"
+  },
+  "retention_weekday_slot_12pm_2026-12-28": {
+    "sent_at": "2026-12-28T07:05:53.405617+00:00",
+    "slot": "slot_12pm",
+    "date": "2026-12-28",
+    "india_title": "\ud83d\udcc8 Mid-Day Technical Radar",
+    "global_title": "\ud83d\udcc8 Mid-Day Technical Radar",
+    "type": "WEEKDAY_2HOUR_RETENTION"
   }
 }
