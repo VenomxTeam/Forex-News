@@ -4982,5 +4982,17 @@
     "india_title": "\ud83d\udcc8 Mid-Day Technical Radar",
     "global_title": "\ud83d\udcc8 Mid-Day Technical Radar",
     "type": "WEEKDAY_2HOUR_RETENTION"
+  },
+  "session_london_2026-12-28": {
+    "sent_at": "2026-12-28T08:38:31.805872+00:00",
+    "session": "LONDON",
+    "date": "2026-12-28",
+    "high_impact_count": 0
+  },
+  "retention_special_monthend_flow_2026_12_2026-12-28_14": {
+    "sent_at": "2026-12-28T08:38:31.805872+00:00",
+    "slot": "monthend_flow_2026_12",
+    "date": "2026-12-28",
+    "type": "SPECIAL_MACRO_HOOK"
   }
 }
