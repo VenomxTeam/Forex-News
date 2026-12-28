@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T21:14:36Z",
+  "updated_at": "2026-12-28T01:28:09Z",
   "events": [
     {
       "id": "nzd_bank_holiday_20240101",
@@ -199845,9 +199845,9 @@
       "title": "Retail Sales y/y",
       "impact": "yellow",
       "time": "2026-12-27T23:50:00Z",
-      "forecast": "",
+      "forecast": "2.4%",
       "previous": "2.4%",
-      "actual": "",
+      "actual": "2.2%",
       "description": "",
       "category": "Economic"
     },
