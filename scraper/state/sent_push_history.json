@@ -5010,5 +5010,17 @@
     "india_title": "\u26a1 Institutional Pre-Market Focus",
     "global_title": "\u26a1 Pre-Europe Order Flow Alert",
     "type": "WEEKDAY_2HOUR_RETENTION"
+  },
+  "session_london_2026-12-29": {
+    "sent_at": "2026-12-29T08:23:14.580017+00:00",
+    "session": "LONDON",
+    "date": "2026-12-29",
+    "high_impact_count": 0
+  },
+  "retention_special_quarter_end_2026_q4_2026-12-29_13": {
+    "sent_at": "2026-12-29T08:23:14.580017+00:00",
+    "slot": "quarter_end_2026_q4",
+    "date": "2026-12-29",
+    "type": "SPECIAL_MACRO_HOOK"
   }
 }
