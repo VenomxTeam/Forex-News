@@ -5030,5 +5030,13 @@
     "india_title": "\ud83c\udfaf US Session Pre-Market Setup",
     "global_title": "\ud83c\udfaf US Session Pre-Market Watch",
     "type": "WEEKDAY_2HOUR_RETENTION"
+  },
+  "retention_weekday_slot_10pm_2026-12-29": {
+    "sent_at": "2026-12-29T16:39:01.424265+00:00",
+    "slot": "slot_10pm",
+    "date": "2026-12-29",
+    "india_title": "\ud83d\ude80 Level Up to PRO: Advanced AI Market Analysis",
+    "global_title": "\ud83d\ude80 Trade with Institutional PRO Edge",
+    "type": "WEEKDAY_2HOUR_RETENTION"
   }
 }
