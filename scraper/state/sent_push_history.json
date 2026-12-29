@@ -5038,5 +5038,41 @@
     "india_title": "\ud83d\ude80 Level Up to PRO: Advanced AI Market Analysis",
     "global_title": "\ud83d\ude80 Trade with Institutional PRO Edge",
     "type": "WEEKDAY_2HOUR_RETENTION"
+  },
+  "15m_gbp_nationwide_hpi_mm_20261230": {
+    "sent_at": "2026-12-29T23:50:49.283671+00:00",
+    "event_id": "gbp_nationwide_hpi_mm_20261230",
+    "currency": "GBP",
+    "title": "Nationwide HPI m/m",
+    "scheduled_time": "2026-12-30T00:00:00Z",
+    "window": "15m",
+    "type": "EVENT_COUNTDOWN"
+  },
+  "15m_chf_retail_sales_yy_20261230": {
+    "sent_at": "2026-12-29T23:50:49.283671+00:00",
+    "event_id": "chf_retail_sales_yy_20261230",
+    "currency": "CHF",
+    "title": "Retail Sales y/y",
+    "scheduled_time": "2026-12-30T00:00:00Z",
+    "window": "15m",
+    "type": "EVENT_COUNTDOWN"
+  },
+  "15m_eur_italian_10_y_bond_auction_20261230": {
+    "sent_at": "2026-12-29T23:50:49.283671+00:00",
+    "event_id": "eur_italian_10_y_bond_auction_20261230",
+    "currency": "EUR",
+    "title": "Italian 10-y Bond Auction",
+    "scheduled_time": "2026-12-30T00:00:00Z",
+    "window": "15m",
+    "type": "EVENT_COUNTDOWN"
+  },
+  "15m_jpy_bank_holiday_20261230": {
+    "sent_at": "2026-12-29T23:50:49.283671+00:00",
+    "event_id": "jpy_bank_holiday_20261230",
+    "currency": "JPY",
+    "title": "Bank Holiday",
+    "scheduled_time": "2026-12-30T00:00:00Z",
+    "window": "15m",
+    "type": "EVENT_COUNTDOWN"
   }
 }
