@@ -5002,5 +5002,13 @@
     "india_title": "\ud83d\udca1 Trader Mindset: Continuous Improvement",
     "global_title": "\ud83d\udca1 Trader Growth: Consistency Over Speed",
     "type": "WEEKDAY_2HOUR_RETENTION"
+  },
+  "retention_weekday_slot_08am_2026-12-29": {
+    "sent_at": "2026-12-29T02:44:27.902925+00:00",
+    "slot": "slot_08am",
+    "date": "2026-12-29",
+    "india_title": "\u26a1 Institutional Pre-Market Focus",
+    "global_title": "\u26a1 Pre-Europe Order Flow Alert",
+    "type": "WEEKDAY_2HOUR_RETENTION"
   }
 }
