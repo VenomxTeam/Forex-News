@@ -5103,5 +5103,13 @@
     "date": "2026-12-30",
     "channel": "https://t.me/ForexBrief",
     "type": "COMMUNITY_TELEGRAM"
+  },
+  "retention_weekday_slot_02pm_2026-12-30": {
+    "sent_at": "2026-12-30T09:58:46.471203+00:00",
+    "slot": "slot_02pm",
+    "date": "2026-12-30",
+    "india_title": "\ud83d\udcca Mid-Day Market Pulse: Gold & Major Crosses",
+    "global_title": "\ud83d\udcca Mid-Day Market Pulse: Gold & Major Crosses",
+    "type": "WEEKDAY_2HOUR_RETENTION"
   }
 }
