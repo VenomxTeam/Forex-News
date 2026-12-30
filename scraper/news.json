@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T12:30:06Z",
+  "updated_at": "2026-12-30T19:50:48Z",
   "events": [
     {
       "id": "nzd_bank_holiday_20240101",
@@ -200167,9 +200167,9 @@
       "title": "Chicago PMI",
       "impact": "yellow",
       "time": "2026-12-30T14:45:00Z",
-      "forecast": "",
+      "forecast": "56",
       "previous": "55.3",
-      "actual": "",
+      "actual": "53.9",
       "description": "",
       "category": "Economic"
     },
