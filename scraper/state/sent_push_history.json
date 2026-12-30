@@ -5074,5 +5074,19 @@
     "scheduled_time": "2026-12-30T00:00:00Z",
     "window": "15m",
     "type": "EVENT_COUNTDOWN"
+  },
+  "daily_morning_red_2026-12-30": {
+    "sent_at": "2026-12-30T02:51:35.086187+00:00",
+    "date": "2026-12-30",
+    "high_impact_count": 1,
+    "type": "DAILY_MORNING_HIGH_IMPACT_DIGEST"
+  },
+  "retention_weekday_slot_08am_2026-12-30": {
+    "sent_at": "2026-12-30T02:51:35.086187+00:00",
+    "slot": "slot_08am",
+    "date": "2026-12-30",
+    "india_title": "\ud83c\udf05 Asian Session Wrap: Key Levels Active",
+    "global_title": "\ud83c\udf05 Asian Session Wrap: Key Levels In Play",
+    "type": "WEEKDAY_2HOUR_RETENTION"
   }
 }
