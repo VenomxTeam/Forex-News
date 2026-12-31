@@ -5131,5 +5131,13 @@
     "session": "TOKYO",
     "date": "2026-12-31",
     "high_impact_count": 0
+  },
+  "retention_weekday_slot_08am_2026-12-31": {
+    "sent_at": "2026-12-31T03:10:47.905413+00:00",
+    "slot": "slot_08am",
+    "date": "2026-12-31",
+    "india_title": "\u2615 Good Morning Trader! Aaj Ka Gameplan Ready?",
+    "global_title": "\u2615 Morning Market Prep: Today's High-Impact Releases",
+    "type": "WEEKDAY_2HOUR_RETENTION"
   }
 }
