@@ -5173,5 +5173,23 @@
     "session": "SYDNEY",
     "date": "2026-12-31",
     "high_impact_count": 0
+  },
+  "30m_cad_bank_holiday_20270101": {
+    "sent_at": "2026-12-31T23:38:13.635342+00:00",
+    "event_id": "cad_bank_holiday_20270101",
+    "currency": "CAD",
+    "title": "Bank Holiday",
+    "scheduled_time": "2027-01-01T00:00:00Z",
+    "window": "30m",
+    "type": "EVENT_COUNTDOWN"
+  },
+  "30m_usd_bank_holiday_20270101": {
+    "sent_at": "2026-12-31T23:38:13.635342+00:00",
+    "event_id": "usd_bank_holiday_20270101",
+    "currency": "USD",
+    "title": "Bank Holiday",
+    "scheduled_time": "2027-01-01T00:00:00Z",
+    "window": "30m",
+    "type": "EVENT_COUNTDOWN"
   }
 }
