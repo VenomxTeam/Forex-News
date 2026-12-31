@@ -5167,5 +5167,11 @@
     "india_title": "\ud83d\udd2e Tomorrow's Macro Minefield Preview",
     "global_title": "\ud83d\udd2e Tomorrow's Economic Minefield Preview",
     "type": "WEEKDAY_2HOUR_RETENTION"
+  },
+  "session_sydney_2027-01-01": {
+    "sent_at": "2026-12-31T21:41:43.018791+00:00",
+    "session": "SYDNEY",
+    "date": "2026-12-31",
+    "high_impact_count": 0
   }
 }
