@@ -5222,5 +5222,13 @@
     "slot": "nfp_friday_2027_01",
     "date": "2027-01-01",
     "type": "SPECIAL_MACRO_HOOK"
+  },
+  "retention_weekday_slot_10pm_2027-01-01": {
+    "sent_at": "2027-01-01T17:59:44.405246+00:00",
+    "slot": "slot_10pm",
+    "date": "2027-01-01",
+    "india_title": "\ud83d\udd2e Tomorrow's Macro Minefield Preview",
+    "global_title": "\ud83d\udd2e Tomorrow's Economic Minefield Preview",
+    "type": "WEEKDAY_2HOUR_RETENTION"
   }
 }
