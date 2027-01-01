@@ -5216,5 +5216,11 @@
     "india_title": "\ud83c\udf10 Currency Flow Alert: Strongest vs Weakest",
     "global_title": "\ud83c\udf10 Currency Strength Divergence Detected",
     "type": "WEEKDAY_2HOUR_RETENTION"
+  },
+  "retention_special_nfp_friday_2027_01_2027-01-01_17": {
+    "sent_at": "2027-01-01T12:22:43.191834+00:00",
+    "slot": "nfp_friday_2027_01",
+    "date": "2027-01-01",
+    "type": "SPECIAL_MACRO_HOOK"
   }
 }
