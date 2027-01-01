@@ -5199,5 +5199,22 @@
     "india_title": "\u2615 Good Morning Trader! Aaj Ka Gameplan Ready?",
     "global_title": "\u2615 Morning Market Prep: Today's High-Impact Releases",
     "type": "WEEKDAY_2HOUR_RETENTION"
+  },
+  "0m_eur_italian_prelim_cpi_mm_20270101": {
+    "sent_at": "2027-01-01T09:59:54.113689+00:00",
+    "event_id": "eur_italian_prelim_cpi_mm_20270101",
+    "currency": "EUR",
+    "title": "Italian Prelim CPI m/m",
+    "scheduled_time": "2027-01-01T10:00:00Z",
+    "window": "0m",
+    "type": "EVENT_COUNTDOWN"
+  },
+  "retention_weekday_slot_02pm_2027-01-01": {
+    "sent_at": "2027-01-01T09:59:54.113689+00:00",
+    "slot": "slot_02pm",
+    "date": "2027-01-01",
+    "india_title": "\ud83c\udf10 Currency Flow Alert: Strongest vs Weakest",
+    "global_title": "\ud83c\udf10 Currency Strength Divergence Detected",
+    "type": "WEEKDAY_2HOUR_RETENTION"
   }
 }
