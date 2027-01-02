@@ -5230,5 +5230,11 @@
     "india_title": "\ud83d\udd2e Tomorrow's Macro Minefield Preview",
     "global_title": "\ud83d\udd2e Tomorrow's Economic Minefield Preview",
     "type": "WEEKDAY_2HOUR_RETENTION"
+  },
+  "retention_sat_sat_1130am_2027-01-02": {
+    "sent_at": "2027-01-02T07:42:42.945657+00:00",
+    "slot": "sat_1130am",
+    "date": "2027-01-02",
+    "type": "SATURDAY_RETENTION"
   }
 }
