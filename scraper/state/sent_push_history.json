@@ -5242,5 +5242,18 @@
     "slot": "yearend_holiday_2027",
     "date": "2027-01-02",
     "type": "SPECIAL_MACRO_HOOK"
+  },
+  "retention_sat_sat_0730pm_2027-01-02": {
+    "sent_at": "2027-01-02T14:49:54.004213+00:00",
+    "slot": "sat_0730pm",
+    "date": "2027-01-02",
+    "type": "SATURDAY_RETENTION"
+  },
+  "telegram_forexbrief_evening_2027-01-02": {
+    "sent_at": "2027-01-02T14:49:54.004213+00:00",
+    "slot": "evening",
+    "date": "2027-01-02",
+    "channel": "https://t.me/ForexBrief",
+    "type": "COMMUNITY_TELEGRAM"
   }
 }
